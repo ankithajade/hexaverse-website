@@ -25,7 +25,7 @@ export default function About() {
       <section className="section">
         <div className="container about-mission">
           <ScrollReveal className="about-mission__text">
-            <p className="path-label"><span>Mission</span></p>
+            <p className="path-label"><span className="path-label__prefix">/</span>mission</p>
             <p className="about-mission__statement">{about.mission}</p>
           </ScrollReveal>
           <ScrollReveal className="about-mission__pillars">
@@ -33,6 +33,7 @@ export default function About() {
               <div key={p.id} className="mini-pillar">
                 <span className="mono muted">0{i + 1}</span>
                 <span className="mini-pillar__title">{p.title}</span>
+                <span className="mini-pillar__cmd mono"><span className="accent">$</span> {p.command}</span>
               </div>
             ))}
           </ScrollReveal>
@@ -66,7 +67,7 @@ export default function About() {
             <p className="mono programme__tag">part of a global network</p>
           </ScrollReveal>
           <ScrollReveal className="programme__text">
-            <p className="path-label"><span>Programme</span></p>
+            <p className="path-label"><span className="path-label__prefix">/</span>programme</p>
             <h2 id="programme-title">Part of {site.programme.name}</h2>
             <p className="lead">{site.programme.blurb}</p>
             <p className="muted" style={{ marginTop: 12 }}>
@@ -86,7 +87,7 @@ export default function About() {
               <Avatar person={lead} size="xl" />
             </ScrollReveal>
             <ScrollReveal className="faculty-lead__text">
-              <p className="path-label"><span>Faculty lead</span></p>
+              <p className="path-label"><span className="path-label__prefix">/</span>faculty lead</p>
               <h2 id="faculty-title">{lead.name}</h2>
               <p className="faculty-lead__role">{lead.role}{lead.department ? ` · ${lead.department}` : ''}</p>
               {quote ? (
@@ -106,7 +107,7 @@ export default function About() {
 
       <section className="section section--ruled" aria-labelledby="timeline-title">
         <div className="container container--mid">
-          <SectionHeader id="timeline-title" label="Timeline" title="Milestones" />
+          <SectionHeader id="timeline-title" label="git log --oneline" prefix="$ " title="Milestones" />
           <ol className="milestones" role="list">
             {about.milestones.map((m, i) => (
               <ScrollReveal as="li" key={i} className="milestone">
@@ -127,7 +128,7 @@ export default function About() {
       <section className="section section--ruled" aria-labelledby="college-title">
         <div className="container college">
           <ScrollReveal>
-            <p className="path-label"><span>Home base</span></p>
+            <p className="path-label"><span className="path-label__prefix">/</span>home base</p>
             <h2 id="college-title">{site.college.name}</h2>
             <p className="lead">We&apos;re based at DBIT in Kumbalagodu, on Mysore Road, Bengaluru. Most of our events run here, and we&apos;ve started taking workshops beyond it.</p>
             <div className="cluster" style={{ marginTop: 24 }}>

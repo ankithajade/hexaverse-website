@@ -4,7 +4,14 @@
   "tagline": "Build Beyond Boundaries",
   "description": "The AWS Student Builder Group at Don Bosco Institute of Technology, Bengaluru. Students learning cloud by building real things: workshops, hackathons, fests and a community that ships.",
   "hero": {
-    "image": "gallery/hexaverse-cloudfest-26/03-group-photo.jpg"
+    "image": "gallery/hexaverse-cloudfest-26/03-group-photo.jpg",
+    "marquee": [
+      "Learn",
+      "Build",
+      "Connect",
+      "Build Beyond Boundaries",
+      "AWS Student Builder Group · DBIT"
+    ]
   },
   "url": "https://awsevents.dbit.edu.in",
   "email": "aws.sbg@dbit.co.in",

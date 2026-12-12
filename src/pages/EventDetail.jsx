@@ -23,7 +23,7 @@ import NotFound from './NotFound';
 function Section({ id, label, title, children }) {
   return (
     <ScrollReveal as="section" className="ev-section" aria-labelledby={`${id}-h`} id={id}>
-      <p className="path-label"><span>{label.charAt(0).toUpperCase() + label.slice(1).replace(/-/g, " ")}</span></p>
+      <p className="path-label"><span className="path-label__prefix">#</span>{label}</p>
       <h2 id={`${id}-h`} className="ev-section__title">{title}</h2>
       {children}
     </ScrollReveal>
@@ -301,7 +301,7 @@ export default function EventDetail() {
 
         <aside className="ev-aside" aria-label="Event at a glance">
           <div className="glance">
-            <p className="path-label"><span>At a glance</span></p>
+            <p className="path-label"><span className="path-label__prefix">&gt;_</span>at a glance</p>
             <dl className="glance__list">
               {glance.map((g) => (
                 <div key={g.label} className="glance__row">

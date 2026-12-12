@@ -35,14 +35,14 @@ export default function SiteFooter() {
         </div>
 
         <nav className="site-footer__col" aria-label="Footer: explore">
-          <p className="path-label"><span>Explore</span></p>
+          <p className="path-label"><span className="path-label__prefix">/</span>explore</p>
           <ul role="list">
             {PRIMARY_NAV.filter((l) => l.to !== '/').map((l) => <li key={l.to}><Link to={l.to}>{l.label}</Link></li>)}
           </ul>
         </nav>
 
         <nav className="site-footer__col" aria-label="Footer: more">
-          <p className="path-label"><span>More</span></p>
+          <p className="path-label"><span className="path-label__prefix">/</span>more</p>
           <ul role="list">
             {MORE_NAV.map((l) => <li key={l.to}><Link to={l.to}>{l.label}</Link></li>)}
             <li><Link to="/privacy">Privacy</Link></li>
@@ -51,7 +51,7 @@ export default function SiteFooter() {
         </nav>
 
         <div className="site-footer__col">
-          <p className="path-label"><span>Find us</span></p>
+          <p className="path-label"><span className="path-label__prefix">/</span>find us</p>
           <address>
             <a href={site.college.website} target="_blank" rel="noopener noreferrer" className="site-footer__college">
               {site.college.name} <FiArrowUpRight aria-hidden="true" />
