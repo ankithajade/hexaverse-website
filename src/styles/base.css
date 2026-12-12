@@ -9,7 +9,9 @@ body {
   font-size: var(--step-0);
   line-height: 1.6;
   color: var(--ink);
-  background: var(--bg);
+  background-color: var(--bg);
+  background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: var(--cell) var(--cell);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
@@ -66,8 +68,32 @@ html.theme-ready body, html.theme-ready .surface-t { transition: background-colo
 .container--mid { max-width: calc(980px + var(--gutter) * 2); }
 .section { position: relative; padding-block: var(--section); }
 .section--tight { padding-block: calc(var(--section) * 0.6); }
-.section + .section--ruled, .section--ruled { border-top: 1px solid var(--line); }
-.section--sunken { background: var(--bg-2); border-block: 1px solid var(--line); }
+.section + .section--ruled, .section--ruled { border-top: 1.5px solid var(--line); }
+/* Tinted band: lilac grid paper. */
+.section--sunken {
+  background-color: var(--violet-tint);
+  background-image: linear-gradient(color-mix(in srgb, var(--violet) 9%, transparent) 1px, transparent 1px), linear-gradient(90deg, color-mix(in srgb, var(--violet) 9%, transparent) 1px, transparent 1px);
+  background-size: var(--cell) var(--cell);
+  border-block: var(--bd);
+}
+/* Full-colour bands. Text colours are fixed so they work in both themes. */
+.band { position: relative; isolation: isolate; border-block: var(--bd); }
+.band--violet { background: var(--violet-deep); color: #fff; }
+.band--ink { background: #17141f; color: #f6f4ef; }
+.band--lime { background: var(--lime); color: #17141f; }
+.band--orange { background: var(--orange); color: #17141f; }
+.band--violet .lead, .band--ink .lead { color: rgba(255, 255, 255, 0.78); }
+.band--lime .lead, .band--orange .lead { color: #2b2733; }
+.band--violet .muted, .band--ink .muted { color: rgba(255, 255, 255, 0.62); }
+.band--violet .accent, .band--ink .accent { color: var(--lime); }
+.band--violet .path-label, .band--ink .path-label { background: var(--lime); color: #17141f; border-color: #17141f; }
+.band--violet .path-label__prefix, .band--ink .path-label__prefix { color: #17141f; }
+.band--grid::before {
+  content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background-image: linear-gradient(rgba(255,255,255,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.06) 1px, transparent 1px);
+  background-size: var(--cell) var(--cell);
+}
+.band--lime.band--grid::before, .band--orange.band--grid::before { background-image: linear-gradient(rgba(23,20,31,0.08) 1px, transparent 1px), linear-gradient(90deg, rgba(23,20,31,0.08) 1px, transparent 1px); }
 .stack > * + * { margin-top: var(--stack, 1rem); }
 .cluster { display: flex; flex-wrap: wrap; gap: var(--gap, 12px); align-items: center; }
 main { display: block; min-height: 60vh; }
@@ -84,6 +110,12 @@ p { text-wrap: pretty; }
 .muted { color: var(--ink-3); }
 .mono { font-family: var(--font-mono); font-feature-settings: 'zero', 'calt' 0; }
 .accent { color: var(--violet); }
+/* Marker-pen highlight behind a word. */
+.mark { position: relative; z-index: 0; white-space: nowrap; }
+.mark::before { content: ''; position: absolute; z-index: -1; left: -0.08em; right: -0.08em; bottom: 0.06em; height: 0.42em; background: var(--lime); transform: skew(-8deg) rotate(-1deg); transform-origin: left; animation: mark-in 700ms var(--ease-out) 300ms both; }
+.mark--orange::before { background: var(--orange); }
+:root[data-theme='dark'] .mark::before { opacity: 0.85; }
+@keyframes mark-in { from { transform: skew(-8deg) rotate(-1deg) scaleX(0); } }
 .nowrap { white-space: nowrap; }
 .tabular { font-variant-numeric: tabular-nums; }
 
