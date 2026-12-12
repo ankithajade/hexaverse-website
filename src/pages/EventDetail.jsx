@@ -23,7 +23,7 @@ import NotFound from './NotFound';
 function Section({ id, label, title, children }) {
   return (
     <ScrollReveal as="section" className="ev-section" aria-labelledby={`${id}-h`} id={id}>
-      <p className="path-label"><span className="path-label__prefix">#</span>{label}</p>
+      <p className="eyebrow">{label}</p>
       <h2 id={`${id}-h`} className="ev-section__title">{title}</h2>
       {children}
     </ScrollReveal>
@@ -284,7 +284,7 @@ export default function EventDetail() {
           )}
 
           {related.length > 0 && (
-            <Section id="notes" label="builder-notes" title="Read the recap">
+            <Section id="notes" label="Builder Notes" title="Read the recap">
               {related.map((p) => (
                 <Link key={p.slug} to={`/blog/${p.slug}`} className="related-post">
                   {p.cover && <Img src={p.cover} alt="" sizes="160px" ratio="4 / 3" />}
@@ -301,7 +301,7 @@ export default function EventDetail() {
 
         <aside className="ev-aside" aria-label="Event at a glance">
           <div className="glance">
-            <p className="path-label"><span className="path-label__prefix">&gt;_</span>at a glance</p>
+            <p className="eyebrow">at a glance</p>
             <dl className="glance__list">
               {glance.map((g) => (
                 <div key={g.label} className="glance__row">

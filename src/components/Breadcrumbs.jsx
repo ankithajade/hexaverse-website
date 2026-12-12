@@ -4,7 +4,7 @@ export default function Breadcrumbs({ items }) {
   return (
     <nav aria-label="Breadcrumb" className="crumbs mono">
       <ol role="list">
-        <li><Link to="/">~</Link></li>
+        <li><Link to="/">Home</Link></li>
         {items.map((it, i) => (
           <li key={i}>
             <span className="crumbs__sep" aria-hidden="true">/</span>

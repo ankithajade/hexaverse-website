@@ -48,7 +48,7 @@ export default function EventPart() {
 
       <div className="container container--mid part-body">
         <p className="part-note mono">
-          <span className="accent">note:</span> {event.title} has ended. Below are the event briefs as they were published before each event.
+          {event.title} has ended. Below are the event briefs as they were published before each event.
         </p>
         {part.items.map((item) => (
           <ScrollReveal as="section" key={item.id} id={item.id} className="part-item" aria-labelledby={`${item.id}-h`}>

@@ -50,7 +50,7 @@ export default function Post() {
         <Markdown>{post.body}</Markdown>
         {ev && (
           <aside className="post__event">
-            <p className="path-label"><span className="path-label__prefix">/</span>related event</p>
+            <p className="eyebrow">related event</p>
             <Link to={`/events/${ev.slug}`} className="post__event-link">{ev.title} <FiArrowRight aria-hidden="true" /></Link>
           </aside>
         )}
