@@ -1,0 +1,165 @@
+{
+  "academicYear": "2026–27",
+  "faculty": [
+    {
+      "name": "Mrs. Champa C H",
+      "role": "Faculty Lead · Event Management",
+      "team": "event-management",
+      "isLead": true,
+      "photo": "",
+      "department": "",
+      "email": "",
+      "linkedin": ""
+    },
+    {
+      "name": "Ms. Ranjitha R",
+      "role": "Faculty Coordinator · Social Media",
+      "team": "social-media",
+      "isLead": false,
+      "photo": "",
+      "department": "",
+      "email": "",
+      "linkedin": ""
+    },
+    {
+      "name": "Mr. Isanaka Sai Praneeth",
+      "role": "Faculty Coordinator · Club Operations",
+      "team": "club-operations",
+      "isLead": false,
+      "photo": "",
+      "department": "",
+      "email": "",
+      "linkedin": ""
+    },
+    {
+      "name": "Mrs. Shambhavi",
+      "role": "Faculty Coordinator · On-site Support",
+      "team": "on-site-support",
+      "isLead": false,
+      "photo": "",
+      "department": "",
+      "email": "",
+      "linkedin": ""
+    },
+    {
+      "name": "Mr. Hemanth Kumar N P",
+      "role": "Faculty Coordinator · Technical",
+      "team": "technical",
+      "isLead": false,
+      "photo": "",
+      "department": "",
+      "email": "",
+      "linkedin": ""
+    }
+  ],
+  "captain": {
+    "name": "",
+    "role": "Captain",
+    "photo": "",
+    "department": "",
+    "year": "",
+    "linkedin": "",
+    "github": ""
+  },
+  "viceCaptain": {
+    "name": "",
+    "role": "Vice Captain",
+    "photo": "",
+    "department": "",
+    "year": "",
+    "linkedin": "",
+    "github": ""
+  },
+  "teams": [
+    {
+      "id": "event-management",
+      "name": "Event Management",
+      "blurb": "Plans and runs every event end to end: formats, timelines, venues, judges and the day-of run sheet.",
+      "faculty": "Mrs. Champa C H",
+      "lead": {
+        "name": "",
+        "role": "Team Lead",
+        "photo": "",
+        "department": "",
+        "year": "",
+        "linkedin": "",
+        "github": ""
+      },
+      "coLeads": [],
+      "specialRoles": [],
+      "members": []
+    },
+    {
+      "id": "social-media",
+      "name": "Social Media",
+      "blurb": "Tells the club's story: posters, reels, live coverage and every announcement on Instagram and LinkedIn.",
+      "faculty": "Ms. Ranjitha R",
+      "lead": {
+        "name": "",
+        "role": "Team Lead",
+        "photo": "",
+        "department": "",
+        "year": "",
+        "linkedin": "",
+        "github": ""
+      },
+      "coLeads": [],
+      "specialRoles": [],
+      "members": []
+    },
+    {
+      "id": "club-operations",
+      "name": "Club Operations",
+      "blurb": "Keeps the club running: permissions, budgets, records, logistics and coordination with the college.",
+      "faculty": "Mr. Isanaka Sai Praneeth",
+      "lead": {
+        "name": "",
+        "role": "Team Lead",
+        "photo": "",
+        "department": "",
+        "year": "",
+        "linkedin": "",
+        "github": ""
+      },
+      "coLeads": [],
+      "specialRoles": [],
+      "members": []
+    },
+    {
+      "id": "on-site-support",
+      "name": "On-site Support",
+      "blurb": "The people you meet at every event: registrations desk, venue setup, wayfinding and keeping things on schedule.",
+      "faculty": "Mrs. Shambhavi",
+      "lead": {
+        "name": "",
+        "role": "Team Lead",
+        "photo": "",
+        "department": "",
+        "year": "",
+        "linkedin": "",
+        "github": ""
+      },
+      "coLeads": [],
+      "specialRoles": [],
+      "members": []
+    },
+    {
+      "id": "technical",
+      "name": "Technical",
+      "blurb": "Builds workshop content, labs and problem statements, and maintains the club's tools and this website.",
+      "faculty": "Mr. Hemanth Kumar N P",
+      "lead": {
+        "name": "",
+        "role": "Team Lead",
+        "photo": "",
+        "department": "",
+        "year": "",
+        "linkedin": "",
+        "github": ""
+      },
+      "coLeads": [],
+      "specialRoles": [],
+      "members": []
+    }
+  ]
+}

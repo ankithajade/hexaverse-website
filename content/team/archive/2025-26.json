@@ -1,0 +1,105 @@
+{
+  "academicYear": "2025–26",
+  "note": "",
+  "faculty": [],
+  "captain": {
+    "name": "",
+    "role": "Captain",
+    "photo": "",
+    "department": "",
+    "year": "",
+    "linkedin": "",
+    "github": ""
+  },
+  "viceCaptain": {
+    "name": "",
+    "role": "Vice Captain",
+    "photo": "",
+    "department": "",
+    "year": "",
+    "linkedin": "",
+    "github": ""
+  },
+  "teams": [
+    {
+      "id": "event-management",
+      "name": "Event Management",
+      "lead": {
+        "name": "",
+        "role": "Team Lead",
+        "photo": "",
+        "department": "",
+        "year": "",
+        "linkedin": "",
+        "github": ""
+      },
+      "coLeads": [],
+      "specialRoles": [],
+      "members": []
+    },
+    {
+      "id": "social-media",
+      "name": "Social Media",
+      "lead": {
+        "name": "",
+        "role": "Team Lead",
+        "photo": "",
+        "department": "",
+        "year": "",
+        "linkedin": "",
+        "github": ""
+      },
+      "coLeads": [],
+      "specialRoles": [],
+      "members": []
+    },
+    {
+      "id": "club-operations",
+      "name": "Club Operations",
+      "lead": {
+        "name": "",
+        "role": "Team Lead",
+        "photo": "",
+        "department": "",
+        "year": "",
+        "linkedin": "",
+        "github": ""
+      },
+      "coLeads": [],
+      "specialRoles": [],
+      "members": []
+    },
+    {
+      "id": "on-site-support",
+      "name": "On-site Support",
+      "lead": {
+        "name": "",
+        "role": "Team Lead",
+        "photo": "",
+        "department": "",
+        "year": "",
+        "linkedin": "",
+        "github": ""
+      },
+      "coLeads": [],
+      "specialRoles": [],
+      "members": []
+    },
+    {
+      "id": "technical",
+      "name": "Technical",
+      "lead": {
+        "name": "",
+        "role": "Team Lead",
+        "photo": "",
+        "department": "",
+        "year": "",
+        "linkedin": "",
+        "github": ""
+      },
+      "coLeads": [],
+      "specialRoles": [],
+      "members": []
+    }
+  ]
+}

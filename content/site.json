@@ -1,0 +1,89 @@
+{
+  "name": "AWS Student Builder Group, DBIT",
+  "shortName": "AWS SBG DBIT",
+  "tagline": "Build Beyond Boundaries",
+  "description": "The AWS Student Builder Group at Don Bosco Institute of Technology, Bengaluru. Students learning cloud by building real things: workshops, hackathons, fests and a community that ships.",
+  "url": "https://awsevents.dbit.edu.in",
+  "email": "aws.sbg@dbit.co.in",
+  "programme": {
+    "name": "AWS Student Builder Groups",
+    "url": "https://builder.aws.com/",
+    "blurb": "AWS Student Builder Groups are student-led communities, supported by Amazon Web Services, where students learn cloud skills, build projects together and connect with the wider AWS builder community."
+  },
+  "college": {
+    "name": "Don Bosco Institute of Technology",
+    "shortName": "DBIT",
+    "website": "https://dbit.co.in",
+    "addressLines": [
+      "Kumbalagodu, Mysore Road",
+      "Bengaluru, Karnataka 560074",
+      "India"
+    ],
+    "mapQuery": "Don Bosco Institute of Technology, Kumbalagodu, Mysore Road, Bengaluru 560074",
+    "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=Don+Bosco+Institute+of+Technology+Bengaluru"
+  },
+  "socials": [
+    {
+      "platform": "instagram",
+      "label": "Instagram",
+      "handle": "@awssbg_dbit",
+      "url": "https://www.instagram.com/awssbg_dbit"
+    },
+    {
+      "platform": "linkedin",
+      "label": "LinkedIn",
+      "handle": "AWS SBG DBIT",
+      "url": "https://www.linkedin.com/company/aws-cloud-club-don-bosco-institute-of-technology/"
+    },
+    {
+      "platform": "github",
+      "label": "GitHub",
+      "handle": "",
+      "url": ""
+    },
+    {
+      "platform": "whatsapp",
+      "label": "WhatsApp community",
+      "handle": "",
+      "url": ""
+    }
+  ],
+  "announcement": {
+    "enabled": false,
+    "id": "announcement-1",
+    "text": "",
+    "linkLabel": "",
+    "link": ""
+  },
+  "forms": {
+    "endpoint": "",
+    "_endpointHelp": "Paste a Formspree form URL (https://formspree.io/f/xxxx) or a Google Apps Script web-app URL. Contact, event feedback and suggestions all post here with a `formType` field so you can tell them apart."
+  },
+  "stats": [
+    {
+      "id": "events",
+      "label": "Events hosted",
+      "value": "auto",
+      "suffix": ""
+    },
+    {
+      "id": "workshops",
+      "label": "Hands-on workshops",
+      "value": "auto",
+      "suffix": ""
+    },
+    {
+      "id": "departments",
+      "label": "Departments reached",
+      "value": 6,
+      "suffix": ""
+    },
+    {
+      "id": "participants",
+      "label": "Student participants",
+      "value": null,
+      "suffix": "+"
+    }
+  ],
+  "credits": "Website built by club members Sadhana S & Ankitha Jade."
+}

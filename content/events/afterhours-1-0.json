@@ -1,0 +1,44 @@
+{
+  "slug": "afterhours-1-0",
+  "title": "AfterHours 1.0",
+  "tagline": "Code Beyond the Clock.",
+  "type": "hackathon",
+  "flagship": false,
+  "start": "2026-10-30",
+  "end": "2026-10-31",
+  "venue": "Don Bosco Institute of Technology, Bengaluru",
+  "audience": "Open to all departments · Inter-college",
+  "format": "In person · Overnight hackathon · Teams",
+  "cover": "",
+  "summary": "DBIT's first 24-hour flagship hackathon and the second mega event of HexaVerse CloudFest '26, open to every department and to students from other colleges.",
+  "description": "**AfterHours 1.0: Code Beyond the Clock** was the second mega event of HexaVerse CloudFest '26 and DBIT's first 24-hour flagship hackathon. It was open to every department and to students from other colleges.",
+  "highlights": [
+    {
+      "value": 24,
+      "label": "Hours of building"
+    }
+  ],
+  "schedule": [],
+  "speakers": [],
+  "winners": [],
+  "albums": [],
+  "resources": [],
+  "registration": {
+    "url": "",
+    "deadline": "",
+    "fee": ""
+  },
+  "links": [
+    {
+      "label": "AfterHours 1.0 microsite",
+      "url": "https://awsevents.dbit.edu.in/afterhours-1.0/"
+    }
+  ],
+  "rating": {
+    "average": null,
+    "count": 0,
+    "breakdown": {}
+  },
+  "parentEvent": "hexaverse-cloudfest-26",
+  "_todo": "Add the full story here: themes, problem statements, judges, sponsors and what the winning teams built."
+}

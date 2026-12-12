@@ -1,0 +1,506 @@
+{
+  "slug": "hexaverse-cloudfest-26",
+  "title": "HexaVerse CloudFest '26",
+  "tagline": "Six departments. Six weeks. One experience.",
+  "type": "fest",
+  "flagship": true,
+  "start": "2026-09-21",
+  "end": "2026-11-06",
+  "venue": "Don Bosco Institute of Technology, Bengaluru",
+  "audience": "All DBIT undergraduates, across every department and year",
+  "format": "In person · 6-week series",
+  "cover": "gallery/hexaverse-cloudfest-26/01-opening-standee.jpg",
+  "summary": "A 6-week interdepartmental series of hands-on workshops, department signature events and campus-wide mega events. Each week spotlighted one department; the mega events brought every branch together.",
+  "description": "**HexaVerse CloudFest '26** was the club's first campus-wide series, and the moment it grew from a club into a campus fixture.\n\nEach week spotlighted a different department at Don Bosco Institute of Technology with a **two-day hands-on workshop** built for that department's domain, followed by a **signature competition**. Every two weeks, a **mega event** threw the doors open to every branch: first *The Convergence*, a campus-wide treasure hunt, then *AfterHours 1.0*, DBIT's first 24-hour hackathon.\n\n### The Cube\nThe identity was a cube. Each face stood for one department, with its own colour, logo and contribution, and all six sides together made one experience. A physical cube installation stood on campus throughout the series as a visual landmark for HexaVerse.\n\n### What students built\n- Trained, deployed and tested ML models with **SageMaker Canvas** and explored **Amazon Bedrock**\n- Built AI apps on **PartyRock** under time pressure\n- Debugged broken systems with **Amazon Q**\n- Built retrieval-augmented generation (RAG) pipelines\n- Connected edge devices to the cloud, and engineering problems to cloud solutions",
+  "highlights": [
+    {
+      "value": 6,
+      "label": "Weeks"
+    },
+    {
+      "value": 6,
+      "label": "Departments"
+    },
+    {
+      "value": 12,
+      "label": "Department events"
+    },
+    {
+      "value": 2,
+      "label": "Mega events"
+    }
+  ],
+  "schedule": [
+    {
+      "date": "2026-09-21",
+      "title": "Opening ceremony + AI & ML workshop, day 1",
+      "tag": "AI & ML",
+      "part": "aiml"
+    },
+    {
+      "date": "2026-09-22",
+      "title": "AI & ML workshop, day 2: AWS Builders Lab",
+      "tag": "AI & ML",
+      "part": "aiml"
+    },
+    {
+      "date": "2026-09-23",
+      "title": "AI & ML signature event: The PartyRock Hack",
+      "tag": "AI & ML",
+      "part": "aiml"
+    },
+    {
+      "date": "2026-09-26",
+      "title": "Mega Event 01: The Convergence treasure hunt",
+      "tag": "Mega event",
+      "part": "the-convergence"
+    },
+    {
+      "date": "2026-10-05",
+      "title": "AI & DS and CSE workshops, day 1",
+      "tag": "AI & DS · CSE",
+      "part": "aids"
+    },
+    {
+      "date": "2026-10-06",
+      "title": "AI & DS and CSE workshops, day 2",
+      "tag": "AI & DS · CSE",
+      "part": "cse"
+    },
+    {
+      "date": "2026-10-07",
+      "title": "AI & DS signature event: Franchise Forge",
+      "tag": "AI & DS",
+      "part": "aids"
+    },
+    {
+      "date": "2026-10-08",
+      "title": "CSE signature event: The Breaking Bug",
+      "tag": "CSE",
+      "part": "cse"
+    },
+    {
+      "date": "2026-10-22",
+      "title": "ISE workshop (The RAG Builder Session) + ECE workshop, day 1",
+      "tag": "ISE · ECE",
+      "part": "ise"
+    },
+    {
+      "date": "2026-10-23",
+      "title": "ECE workshop, day 2: Edge-to-Cloud",
+      "tag": "ECE",
+      "part": "ece"
+    },
+    {
+      "date": "2026-10-24",
+      "title": "ISE signature event: Blueprint to Live",
+      "tag": "ISE",
+      "part": "ise"
+    },
+    {
+      "date": "2026-10-29",
+      "title": "ECE signature event: Wave 'n' Wire",
+      "tag": "ECE",
+      "part": "ece"
+    },
+    {
+      "date": "2026-10-30",
+      "title": "Mega Event 02: AfterHours 1.0 hackathon begins",
+      "tag": "Mega event",
+      "part": "afterhours"
+    },
+    {
+      "date": "2026-10-31",
+      "title": "AfterHours 1.0: final demos and results",
+      "tag": "Mega event",
+      "part": "afterhours"
+    },
+    {
+      "date": "2026-11-02",
+      "title": "EEE workshop, day 1: Grid2Cloud",
+      "tag": "EEE",
+      "part": "eee"
+    },
+    {
+      "date": "2026-11-03",
+      "title": "EEE workshop, day 2",
+      "tag": "EEE",
+      "part": "eee"
+    },
+    {
+      "date": "2026-11-04",
+      "title": "EEE signature event: FetchNFix",
+      "tag": "EEE",
+      "part": "eee"
+    },
+    {
+      "date": "2026-11-06",
+      "title": "Valedictory: closing ceremony",
+      "tag": "Valedictory"
+    }
+  ],
+  "speakers": [],
+  "winners": [],
+  "albums": [
+    "hexaverse-cloudfest-26"
+  ],
+  "resources": [
+    {
+      "label": "AI & ML: workshop brief",
+      "url": "/pdfs/aiml-workshop.pdf",
+      "kind": "pdf"
+    },
+    {
+      "label": "AI & ML: event rulebook",
+      "url": "/pdfs/aiml-event.pdf",
+      "kind": "pdf"
+    },
+    {
+      "label": "AI & DS: workshop brief",
+      "url": "/pdfs/aids-workshop.pdf",
+      "kind": "pdf"
+    },
+    {
+      "label": "AI & DS: event rulebook",
+      "url": "/pdfs/aids-event.pdf",
+      "kind": "pdf"
+    },
+    {
+      "label": "CSE: workshop brief",
+      "url": "/pdfs/cse-workshop.pdf",
+      "kind": "pdf"
+    },
+    {
+      "label": "CSE: event rulebook",
+      "url": "/pdfs/cse-event.pdf",
+      "kind": "pdf"
+    },
+    {
+      "label": "ISE: workshop brief",
+      "url": "/pdfs/ise-workshop.pdf",
+      "kind": "pdf"
+    },
+    {
+      "label": "ISE: event rulebook",
+      "url": "/pdfs/ise-event.pdf",
+      "kind": "pdf"
+    },
+    {
+      "label": "ECE: workshop brief",
+      "url": "/pdfs/ece-workshop.pdf",
+      "kind": "pdf"
+    },
+    {
+      "label": "ECE: event rulebook",
+      "url": "/pdfs/ece-event.pdf",
+      "kind": "pdf"
+    },
+    {
+      "label": "EEE: workshop brief",
+      "url": "/pdfs/eee-workshop.pdf",
+      "kind": "pdf"
+    },
+    {
+      "label": "EEE: event rulebook",
+      "url": "/pdfs/eee-event.pdf",
+      "kind": "pdf"
+    }
+  ],
+  "registration": {
+    "url": "",
+    "deadline": "",
+    "fee": ""
+  },
+  "links": [],
+  "rating": {
+    "average": null,
+    "count": 0,
+    "breakdown": {}
+  },
+  "parts": [
+    {
+      "slug": "aiml",
+      "kind": "department-week",
+      "label": "Week 01",
+      "title": "AI & ML Week",
+      "department": "Department of AI & ML",
+      "dates": "21 – 23 September 2026",
+      "color": "#42b4ff",
+      "logo": "/assets/aiml-sbg-logo.svg",
+      "image": "/images/hexaverse/aiml-cube.webp",
+      "summary": "Step into AIML Week for a practical journey across artificial intelligence, machine learning, and cloud technologies. Explore AWS services, work with real datasets, build and deploy machine learning models, and experiment with modern AI tools. The week also brings a competitive edge through a multi-round challenge where technical knowledge meets creativity, problem-solving, and application building.",
+      "items": [
+        {
+          "id": "aiml-workshop",
+          "type": "Workshop",
+          "title": "AWS Builders Lab",
+          "start": "2026-09-21",
+          "end": "2026-09-22",
+          "dates": "21 – 22 Sept 2026",
+          "venue": "B-311 & B-312",
+          "format": "Individual",
+          "fee": "Free for DBIT students",
+          "rulebook": "/pdfs/aiml-workshop.pdf",
+          "description": "AWS Builders Lab brings cloud computing and machine learning together through guided, hands-on experiences. Participants work directly with AWS services and explore how a machine learning workflow moves from data to a trained, deployed, and testable model.\n\nThe workshop is designed to be approachable for students who are new to AWS while still giving experienced learners plenty to experiment with.\n\n*Participants can look forward to:*\n- Exploring core AWS services such as **IAM, EC2, and S3**\n- Experimenting with **Amazon Bedrock** and cloud-based AI capabilities\n- Working with **SageMaker Canvas** and real datasets\n- Training and evaluating a **machine learning model**\n- Registering, deploying, and testing a model through a practical workflow\n- Getting a hands-on introduction to **MLOps, monitoring, and cloud resource management**\n\nRather than stopping at concepts, the workshop lets participants actually work through the technology and see how the pieces connect."
+        },
+        {
+          "id": "aiml-event",
+          "type": "Signature Event",
+          "title": "The PartyRock Hack: Building the Future with AI",
+          "start": "2026-09-23",
+          "end": "2026-09-23",
+          "dates": "23 Sept 2026",
+          "venue": "A-001",
+          "format": "Individual",
+          "fee": "₹52 per head",
+          "rulebook": "/pdfs/aiml-event.pdf",
+          "description": "**PartyRockHack** is a three-round individual challenge that takes participants from testing their AWS and cloud knowledge to building practical AI-powered applications. Each stage introduces a different kind of problem-solving, making the experience progressively more hands-on.\n\nParticipants will work with **AWS PartyRock** to explore data, experiment with AI-powered applications, and develop a solution to a campus-focused challenge — all while making decisions under time constraints. Solutions will be evaluated on **functionality, usability, innovation, and practical value**, with participants getting the opportunity to showcase both their technical understanding and creativity.\n\nWhether you're already comfortable with cloud technologies or curious about building with AI tools, PartyRockHack offers a progressive challenge that takes you from **knowledge → experimentation → creation.**"
+        }
+      ]
+    },
+    {
+      "slug": "aids",
+      "kind": "department-week",
+      "label": "Week 02",
+      "title": "AI & DS Week",
+      "department": "Department of AI & DS",
+      "dates": "5 – 7 October 2026",
+      "color": "#e0b800",
+      "logo": "/assets/aids-sbg-logo.svg",
+      "image": "/images/hexaverse/aids-cube.webp",
+      "summary": "Step into an AI&DS experience that moves from exploring AWS and generative AI to putting those tools into action. Start with Amazon Bedrock, prompt engineering and Amazon S3 through a hands-on preparation workshop, then take those skills into Franchise Forge: The Studio Challenge. Work with a team to create an original franchise, develop its characters and visuals, respond to unexpected changes and pitch your final vision.",
+      "items": [
+        {
+          "id": "aids-workshop",
+          "type": "Workshop",
+          "title": "Franchise Forge Labs",
+          "start": "2026-10-05",
+          "end": "2026-10-06",
+          "dates": "5 – 6 Oct 2026",
+          "venue": "B-218 & B-219",
+          "format": "Individual",
+          "fee": "Free for DBIT students",
+          "rulebook": "/pdfs/aids-workshop.pdf",
+          "description": "**Build with AWS. Create with AI. Compete with Creativity.**\n\n**Franchise Forge** Workshop introduces participants to the AWS workflow they will use during the Studio Challenge. Starting with AWS and cloud fundamentals, the workshop moves into Amazon Bedrock, prompt engineering and Amazon S3 through practical, hands-on activities. Participants learn how to use **Bedrock** to brainstorm and refine creative ideas, then organise their working assets in an **S3 Studio Vault**.\n\nThe focus is on getting participants comfortable with the complete workflow before entering the competition.\n\n- AWS account and Management Console basics\n- Cloud and AWS fundamentals\n- Amazon Bedrock for creative development\n- Prompt engineering for generating and refining ideas\n- Amazon S3 for organising project assets\n- Bedrock → Create/Refine → S3 → Submission workflow\n\nThe workshop is accessible to beginners while giving participants the practical foundation needed for Franchise Forge."
+        },
+        {
+          "id": "aids-event",
+          "type": "Signature Event",
+          "title": "Franchise Forge: The Studio Challenge",
+          "start": "2026-10-07",
+          "end": "2026-10-07",
+          "dates": "7 Oct 2026",
+          "venue": "A-001",
+          "format": "Teams of 2–3",
+          "fee": "₹52 per head",
+          "rulebook": "/pdfs/aids-event.pdf",
+          "description": "**The Studio Challenge** puts teams in the role of entertainment Studios and challenges them to build an original franchise from the ground up. Across three rounds, teams develop their franchise concept, create its characters and visual identity, build a marketing strategy and adapt their work when an unexpected Breaking News scenario changes the situation.\n\n**Amazon Bedrock** supports brainstorming and refinement, while **Amazon S3** helps teams organise their working assets throughout the challenge. After the **three rounds**, the *Top 5 teams* advance to the final pitch, where they present their complete franchise, explain their creative decisions and respond to judges' questions.\n\nIt brings together cloud tools, creative thinking, teamwork, rapid decision-making and the pressure of adapting an idea when the situation suddenly changes."
+        }
+      ]
+    },
+    {
+      "slug": "cse",
+      "kind": "department-week",
+      "label": "Week 03",
+      "title": "CSE Week",
+      "department": "Department of CSE",
+      "dates": "5 – 8 October 2026",
+      "color": "#ad5cff",
+      "logo": "/assets/cse-sbg-logo.svg",
+      "image": "/images/hexaverse/cse-cube.webp",
+      "summary": "The Computer Science and Engineering week takes you from exploring cloud technologies to applying them in a high-pressure system recovery challenge. Get handson with Amazon Q and commonly used AWS services, test your understanding, and then put those skills into action as your team works through a simulated hacker attack. Solve coding challenges, recover compromised system components, and race against the clock to restore what was lost.",
+      "items": [
+        {
+          "id": "cse-workshop",
+          "type": "Workshop",
+          "title": "Breaking Bug: The Debugging Masterclass",
+          "start": "2026-10-05",
+          "end": "2026-10-06",
+          "dates": "5 – 6 Oct 2026",
+          "venue": "DBIT campus",
+          "format": "Individual",
+          "fee": "Free for DBIT students",
+          "rulebook": "/pdfs/cse-workshop.pdf",
+          "description": "Get introduced to the technologies that power the challenge ahead. **THE BREAKING BUG** is a day-long, hands-on experience focused on **Amazon Q and commonly used AWS services**, helping participants understand how these tools can be applied in practical cloud-based scenarios. \n\nThe workshop is designed to take participants from the fundamentals to actively working with the concepts, making it accessible even without prior AWS experience. An interactive end-of-day quiz brings the experience together, giving participants a chance to apply what they have explored while offering a glimpse of what awaits in the signature challenge. \n\n*What to look forward to:*\n- Explore Amazon Q and its practical applications\n- Get familiar with commonly used AWS services\n- Understand how cloud services can work together in real-world scenarios\n- Apply concepts through hands-on activities\n- Test your understanding through an interactive quiz\n- Build familiarity with the tools and concepts used in the upcoming challenge\n\nNo prior knowledge is required — the workshop begins with the fundamentals and builds from there."
+        },
+        {
+          "id": "cse-event",
+          "type": "Signature Event",
+          "title": "The Breaking Bug: The Amazon Q Debugging Challenge",
+          "start": "2026-10-08",
+          "end": "2026-10-08",
+          "dates": "8 Oct 2026",
+          "venue": "A-001",
+          "format": "Teams of 2–3",
+          "fee": "₹52 per head",
+          "rulebook": "/pdfs/cse-event.pdf",
+          "description": "A system has been compromised. Critical components are down, and your team has to bring them back. \n\n**THE BREAKING BUG** is a ***three-round***, team-based system recovery challenge built around a simulated hacker attack. Participants must work through **code-based challenges using Amazon Q**, solving problems to progress through the system and gradually recover compromised components such as the dashboard and login pages. \n\nThe challenge brings together **coding, cloud technology, logical problem-solving, and teamwork**, with every decision made under time pressure. Rather than simply answering questions, teams must use their technical understanding to move through a scenario where each solved challenge brings the system closer to recovery. \n\nWith three rounds designed to test both individual thinking and team coordination, **THE BREAKING BUG** turns system recovery into a race against the clock."
+        }
+      ]
+    },
+    {
+      "slug": "ise",
+      "kind": "department-week",
+      "label": "Week 04",
+      "title": "ISE Week",
+      "department": "Department of ISE",
+      "dates": "22 – 24 October 2026",
+      "color": "#ff57e9",
+      "logo": "/assets/ise-sbg-logo.svg",
+      "image": "/images/hexaverse/ise-cube.webp",
+      "summary": "Step into a week where cloud computing meets Generative AI and practical problem solving. Explore AWS fundamentals, build a RAG-based Knowledge Base with Amazon Bedrock, and put your skills to the test in a competitive challenge. From working with S3 and cloud services to designing solutions for real-world scenarios, the week offers a mix of hands-on exploration, technical thinking, teamwork, and competition.",
+      "items": [
+        {
+          "id": "ise-workshop",
+          "type": "Workshop",
+          "title": "The RAG Builder Session",
+          "start": "2026-10-22",
+          "end": "2026-10-22",
+          "dates": "22 Oct 2026",
+          "venue": "DBIT campus",
+          "format": "Individual",
+          "fee": "Free for DBIT students",
+          "rulebook": "/pdfs/ise-workshop.pdf",
+          "description": "Get hands-on with the AWS ecosystem and explore how cloud services can power modern AI applications. The session takes you from the basics of AWS and S3 to **Retrieval-Augmented Generation (RAG)** and **Amazon Bedrock**.\n\nParticipants will work with AWS services directly, connect documents to a Knowledge Base, and see how relevant information can be retrieved and used to generate grounded responses.\n\n*What to expect:*\n* Get familiar with AWS and its core cloud services\n* Create and work with an Amazon S3 bucket\n* Explore AI, Generative AI, and RAG concepts\n* Work with Amazon Bedrock and Knowledge Bases\n* Build and test a RAG-based Knowledge Base\n* Gain practical experience that prepares you for the department's signature challenge\n\nNo advanced prior knowledge is required. Basic familiarity with cloud or AI concepts is helpful but not essential."
+        },
+        {
+          "id": "ise-event",
+          "type": "Signature Event",
+          "title": "Blueprint to Live: Quiz it. Debug it. Design it. Deploy it.",
+          "start": "2026-10-24",
+          "end": "2026-10-24",
+          "dates": "24 Oct 2026",
+          "venue": "A-001",
+          "format": "Teams of 2–3",
+          "fee": "₹52 per head",
+          "rulebook": "/pdfs/ise-event.pdf",
+          "description": "Go from a question to a live deployment. **Blueprint to Live** is a **three-round** team challenge that follows an idea from start to finish: quiz, debug, design, deploy. **Teams of 2–3** test their CS fundamentals, track down bugs, and finish by putting a working design on the cloud.\n\nThe challenge moves from **knowledge to code to cloud**. It opens with the **Warm-Up Rally**, a 20-question quiz on mixed CS concepts. Next comes Bug Bounty, a case-file challenge of buggy code snippets, dry runs and simple architecture questions. The **top 10 teams** then reach the **Final Build-Off**. There they pick a problem statement, draw a high-level architecture, build a static web UI, deploy it on EC2, and pitch to the judges with a **3-minute presentation** followed by 2 minutes of Q&A.\n\nWhether you enjoy debugging code, designing systems, or want to see your idea running live on the cloud, Blueprint to Live lets you test your thinking in a challenge where a working deployment is the finish line. You don’t need to know specific AWS services. If you’re comfortable with the basics of programming, you’re ready."
+        }
+      ]
+    },
+    {
+      "slug": "ece",
+      "kind": "department-week",
+      "label": "Week 05",
+      "title": "ECE Week",
+      "department": "Department of ECE",
+      "dates": "22 – 29 October 2026",
+      "color": "#00c46f",
+      "logo": "/assets/ece-sbg-logo.svg",
+      "image": "/images/hexaverse/ece-cube.webp",
+      "summary": "Get ready for a week built around electronics, intelligent systems, and hands-on problem solving. \nExplore how AI, sensors, communication protocols, embedded systems, and interactive hardware come together to create smarter solutions. Whether you enjoy building circuits, experimenting with technology, or solving challenges under pressure, ECE Week brings you opportunities to learn, build, and compete.",
+      "items": [
+        {
+          "id": "ece-workshop",
+          "type": "Workshop",
+          "title": "Edge‑to‑Cloud Workshop",
+          "start": "2026-10-22",
+          "end": "2026-10-23",
+          "dates": "22 – 23 Oct 2026",
+          "venue": "DBIT campus",
+          "format": "Individual",
+          "fee": "Free for DBIT students",
+          "rulebook": "/pdfs/ece-workshop.pdf",
+          "description": "**Design, Train & Bring Intelligent Systems to Life**\n\nTake your electronics knowledge beyond conventional circuits and explore how ***ML, embedded systems, sensors, gestures, and connected communication*** can come together to create intelligent, interactive solutions.\n\n*What you'll explore:*\n- Train ML models for component and gesture recognition \n- Build MQTT-based communication between system components \n- Design and validate virtual circuits \n- Control circuit behaviour using gesture recognition \n- Integrate ML, communication, and circuit logic into a working system\n\nNo long lectures. No passive demonstrations. \n\nYou'll train, build, experiment, test, troubleshoot, and integrate - getting a glimpse of how modern intelligent embedded systems are designed."
+        },
+        {
+          "id": "ece-event",
+          "type": "Signature Event",
+          "title": "Wave 'n' Wire: The Smart System Challenge",
+          "start": "2026-10-29",
+          "end": "2026-10-29",
+          "dates": "29 Oct 2026",
+          "venue": "A-001",
+          "format": "Teams of 2–3",
+          "fee": "₹52 per head",
+          "rulebook": "/pdfs/ece-event.pdf",
+          "description": "**Build the System. Master the Challenge.**\n\n*What if your team was given a real-world problem and you had to engineer the solution from scratch?*\n\nTake on a real-world engineering challenge where **electronics, ML, communication, and embedded systems** come together.\n\nWork in teams to analyse a unique scenario, design your approach, train recognition models, build virtual circuits, establish MQTT communication, and integrate everything into a working system.\n\nProgress through **four challenging levels**, each with new tasks and constraints. There are no step-by-step solutions - *your team has to think, build, troubleshoot, and make it work.*"
+        }
+      ]
+    },
+    {
+      "slug": "eee",
+      "kind": "department-week",
+      "label": "Week 06",
+      "title": "EEE Week",
+      "department": "Department of EEE",
+      "dates": "2 – 4 November 2026",
+      "color": "#ff9900",
+      "logo": "/assets/eee-sbg-logo.svg",
+      "image": "/images/hexaverse/eee-cube.webp",
+      "summary": "EEE Week brings together technology, engineering, and competition in an experience designed for curious students. Explore how cloud technologies can connect with engineering applications, get hands-on with practical concepts, and put your skills to the test through a three-round technical challenge. Whether you enjoy building, experimenting, solving problems, or competing under pressure, there’s something here to keep you engaged.",
+      "items": [
+        {
+          "id": "eee-workshop",
+          "type": "Workshop",
+          "title": "Grid2Cloud: From Engineering Problems to Cloud Solutions",
+          "start": "2026-11-02",
+          "end": "2026-11-03",
+          "dates": "2 – 3 Nov 2026",
+          "venue": "DBIT campus",
+          "format": "Individual",
+          "fee": "Free for DBIT students",
+          "rulebook": "/pdfs/eee-workshop.pdf",
+          "description": "Discover how cloud computing can be applied to real engineering scenarios in your domain through an interactive, beginner-friendly experience. The workshop takes students beyond theory and into practical exploration of AWS services and their role in building connected and scalable solutions.\n\n*Participants can look forward to:*\n\n* Exploring the fundamentals of cloud computing and AWS\n* Understanding AWS services such as **IoT Core, SQS, Lambda, S3, SNS, CloudWatch, and EC2**\n* Connecting **cloud concepts** with Electrical and Electronics Engineering applications\n* Working through practical examples and hands-on activities\n* Understanding how different cloud services can work together as a complete solution\n* Designing and exploring a practical **Smart Energy Monitoring System**\n\nNo cloud background is required. The workshop is designed to make cloud technology approachable while giving students a chance to experiment, build, and think like engineers.\n\nThe workshop also gives participants a strong foundation for the signature event by introducing them to relevant technologies, concepts, and problem-solving approaches."
+        },
+        {
+          "id": "eee-event",
+          "type": "Signature Event",
+          "title": "FetchNFix: Spot before it Sparks",
+          "start": "2026-11-04",
+          "end": "2026-11-04",
+          "dates": "4 Nov 2026",
+          "venue": "A-001",
+          "format": "Teams of 2–4",
+          "fee": "₹32 per head",
+          "rulebook": "/pdfs/eee-event.pdf",
+          "description": "**Think fast. Solve smart. Engineer your way through the challenge.**\n\nThe **EEE Signature Event** is a **three-round** team-based technical challenge where participants face a series of engineering problems designed to test how well they can **understand a situation, identify the right approach, and turn their ideas into workable solutions.** Each round introduces a different challenge, pushing teams to apply their technical knowledge while adapting to new constraints and making decisions under time pressure.\n\nRather than simply testing what you remember, the challenge focuses on **how you think and respond**. Teams will analyse problems, work through technical challenges, collaborate on solutions, and make strategic choices as they progress through the competition. With every round bringing a new twist, participants will need a **balance of engineering knowledge, creativity, teamwork, and quick thinking** to stay ahead.\n\nWhether you're someone who enjoys solving technical problems, working with your team, or taking on challenges where there isn't always an obvious answer, **FetchNfix** gives you a chance to put your skills to the test in a competitive and engaging environment."
+        }
+      ]
+    },
+    {
+      "slug": "the-convergence",
+      "kind": "mega-event",
+      "label": "Mega Event 01",
+      "title": "The Convergence",
+      "department": "Open to all departments",
+      "dates": "26 September 2026",
+      "color": "#8aab00",
+      "summary": "A campus-wide pursuit where clues, codes, logic, and teamwork converge in the search for what's hidden.",
+      "items": [
+        {
+          "id": "treasure-hunt",
+          "type": "Mega Event",
+          "title": "The Convergence: Campus-wide Treasure Hunt",
+          "start": "2026-09-26",
+          "end": "2026-09-26",
+          "dates": "26 September 2026, 9:30 AM – 2:00 PM",
+          "venue": "Starting point: A-001",
+          "format": "Teams of 3",
+          "fee": "₹82 per head",
+          "description": "### About the Hunt\n\nGet ready for **The Convergence**, a campus-wide treasure hunt that puts your ***problem-solving, teamwork, observation, and speed*** to the test. \n\nTeams begin at the designated starting point, where the ***first clue and its corresponding code entry*** are revealed. \nEach clue leads to the next location, where teams must find the designated sticker and complete the challenge associated with that checkpoint. \n\nAt every checkpoint, participants must **enter the correct code** to record their progress and unlock the information needed to continue the hunt. \nFollow the trail, crack the challenges, and stay ahead of the other teams — because every second counts. \n\nThe hunt continues through multiple checkpoints until teams reach the **final hand-in**, where the completed solution must be submitted.\n\n### Rules and Format\n\n- Each team must consist of exactly 3 members.\n- Teams must follow the clues and checkpoints in the designated order.\n- The correct code must be entered at each stage to record progress and reveal the next part of the hunt.\n- Teams must complete the required challenge at each checkpoint before proceeding.\n- Participants must not damage, move, or tamper with campus property or event materials.\n- Any form of disruption to classes or campus activities may result in disqualification.\n- Teams must follow the instructions given by volunteers and coordinators at checkpoints.\n- The first team to successfully complete the final hand-in with the required solution wins the treasure hunt.\n\n### Eligibility\n\nOpen to **all undergraduate students**, across all departments and academic years. \n*Cross-departmental team formation is encouraged.*\n\n**Follow the clue. Crack the code. Reach the Convergence.**"
+        }
+      ],
+      "legacyPaths": [
+        "/events/treasure-hunt",
+        "/register/treasure-hunt"
+      ]
+    },
+    {
+      "slug": "afterhours",
+      "kind": "mega-event",
+      "label": "Mega Event 02",
+      "title": "AfterHours 1.0",
+      "department": "Open to all departments · Inter-college",
+      "dates": "30 – 31 October 2026",
+      "color": "#6c3bff",
+      "summary": "DBIT's first 24-hour flagship hackathon: Code Beyond the Clock.",
+      "linkTo": "/events/afterhours-1-0",
+      "items": []
+    }
+  ],
+  "legacyPaths": [
+    "/departments/:part",
+    "/register/:eventId"
+  ]
+}

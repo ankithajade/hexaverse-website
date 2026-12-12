@@ -1,0 +1,31 @@
+{
+  "intro": "We're the AWS Student Builder Group at Don Bosco Institute of Technology, Bengaluru: a student-run community that learns cloud by building with it. Hands-on workshops, hackathons, campus-wide fests and a crew that helps each other ship.",
+  "mission": "Make building in the cloud feel normal for every student at DBIT, whatever their branch or year. We teach by doing, put real AWS tools in students' hands early, and open doors to the wider builder community beyond campus.",
+  "pillars": [
+    { "id": "learn", "title": "Learn", "command": "learn --path cloud-practitioner", "text": "Beginner-friendly workshops, guided AWS learning paths and certification guidance, from your first Builder ID to your first certification." },
+    { "id": "build", "title": "Build", "command": "build --team --ship", "text": "Hackathons, labs and challenges where you ship real things on AWS: ML models, AI apps, serverless backends, edge-to-cloud systems." },
+    { "id": "connect", "title": "Connect", "command": "connect --campus --community", "text": "Meet builders across every department and other colleges, learn from industry speakers, and plug into the global AWS community." }
+  ],
+  "benefits": [
+    { "title": "Hands-on workshops", "text": "Two-day, lab-first sessions on real AWS services: IAM, EC2, S3, SageMaker, Bedrock, Amazon Q and more." },
+    { "title": "Hackathons & challenges", "text": "From department signature events to AfterHours, our 24-hour flagship hackathon." },
+    { "title": "AWS learning paths", "text": "Curated beginner-to-advanced paths using AWS's own free training, so you always know what to learn next." },
+    { "title": "Certification guidance", "text": "Advice on which AWS certification to aim for first, how to prepare and which free resources help." },
+    { "title": "Community", "text": "A crew of builders across branches and years, plus links to the wider AWS Student Builder Group network." },
+    { "title": "Leadership experience", "text": "Run real events with real stakes: planning, design, operations, on-site support and technical delivery." }
+  ],
+  "facultyMessage": {
+    "quote": "",
+    "by": "Mrs. Champa C H",
+    "role": "Faculty Lead"
+  },
+  "milestones": [
+    { "date": "", "title": "The club is founded at DBIT", "text": "Started as the AWS Cloud Club at Don Bosco Institute of Technology." },
+    { "date": "2026-09-21", "title": "HexaVerse CloudFest '26 opens", "text": "A 6-week interdepartmental series kicks off with the AI & ML week.", "link": "/events/hexaverse-cloudfest-26" },
+    { "date": "2026-09-26", "title": "The Convergence", "text": "Our first campus-wide mega event: a treasure hunt across DBIT.", "link": "/events/hexaverse-cloudfest-26/the-convergence" },
+    { "date": "2026-10-30", "title": "AfterHours 1.0", "text": "DBIT's first 24-hour flagship hackathon, open to other colleges.", "link": "/events/afterhours-1-0" },
+    { "date": "2026-11-06", "title": "HexaVerse wraps up", "text": "Six departments, six weeks, one experience. Valedictory and closing ceremony." },
+    { "date": "2026-11", "title": "First outreach workshop", "text": "A faculty workshop at PES College of Engineering, Mandya.", "link": "/events/faculty-workshop-pes-mandya" },
+    { "date": "2026-12", "title": "A permanent home on the web", "text": "The event site becomes the club's official website." }
+  ]
+}

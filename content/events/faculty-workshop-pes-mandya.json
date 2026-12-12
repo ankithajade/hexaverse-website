@@ -1,0 +1,34 @@
+{
+  "slug": "faculty-workshop-pes-mandya",
+  "title": "Faculty Workshop at PES Mandya",
+  "tagline": "Taking cloud skills beyond our own campus.",
+  "type": "outreach",
+  "flagship": false,
+  "start": "2026-11-01",
+  "end": "2026-11-30",
+  "dateDisplay": "November 2026",
+  "venue": "PES College of Engineering, Mandya",
+  "audience": "Faculty members",
+  "format": "In person · Workshop",
+  "cover": "",
+  "summary": "A hands-on cloud workshop for faculty at PES College of Engineering, Mandya, run by our club's team.",
+  "description": "Our club took its workshop format on the road with a hands-on cloud session for faculty at **PES College of Engineering, Mandya**.",
+  "highlights": [],
+  "schedule": [],
+  "speakers": [],
+  "winners": [],
+  "albums": [],
+  "resources": [],
+  "registration": {
+    "url": "",
+    "deadline": "",
+    "fee": ""
+  },
+  "links": [],
+  "rating": {
+    "average": null,
+    "count": 0,
+    "breakdown": {}
+  },
+  "_todo": "Add the details here: exact date, topics covered, the club members who led the sessions and what participants built."
+}

@@ -1,0 +1,164 @@
+{
+  "intro": "You don't need a credit card, a CS degree or a senior's notes to start with AWS. Here are the paths we recommend, built almost entirely on AWS's own free training.",
+  "levels": [
+    {
+      "id": "beginner",
+      "title": "Beginner",
+      "subtitle": "Never touched the cloud? Start here.",
+      "outcome": "Understand what the cloud is, find your way around the AWS console, and be ready for AWS Certified Cloud Practitioner.",
+      "items": [
+        {
+          "title": "Create your AWS Builder ID",
+          "provider": "AWS",
+          "url": "https://profile.aws.amazon.com/",
+          "format": "Setup",
+          "duration": "5 min",
+          "free": true,
+          "text": "One free profile for AWS Skill Builder, Builder Center, PartyRock and more. No credit card. Step-by-step guide below."
+        },
+        {
+          "title": "AWS Cloud Practitioner Essentials",
+          "provider": "AWS Skill Builder",
+          "url": "https://skillbuilder.aws/",
+          "format": "Course",
+          "duration": "~6 hrs",
+          "free": true,
+          "text": "AWS's official intro to cloud concepts, core services, security, pricing and support. Search for the course title on Skill Builder."
+        },
+        {
+          "title": "AWS Educate",
+          "provider": "AWS",
+          "url": "https://aws.amazon.com/education/awseducate/",
+          "format": "Self-paced",
+          "duration": "Flexible",
+          "free": true,
+          "text": "Free, student-friendly cloud courses and hands-on labs with no AWS account or credit card needed."
+        },
+        {
+          "title": "Build an AI app on PartyRock",
+          "provider": "PartyRock",
+          "url": "https://partyrock.aws/",
+          "format": "Playground",
+          "duration": "30 min",
+          "free": true,
+          "text": "A no-code playground for generative AI apps, and the tool behind our PartyRock Hack at HexaVerse."
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "title": "Intermediate",
+      "subtitle": "Comfortable with the basics? Start building.",
+      "outcome": "Design and deploy real architectures, and prepare for an Associate-level certification.",
+      "items": [
+        {
+          "title": "AWS Workshops",
+          "provider": "AWS",
+          "url": "https://workshops.aws/",
+          "format": "Hands-on labs",
+          "duration": "1–4 hrs each",
+          "free": true,
+          "text": "Hundreds of step-by-step workshops written by AWS teams, from serverless APIs to containers and ML."
+        },
+        {
+          "title": "AWS Well-Architected Framework",
+          "provider": "AWS",
+          "url": "https://aws.amazon.com/architecture/well-architected/",
+          "format": "Reading",
+          "duration": "Flexible",
+          "free": true,
+          "text": "The six pillars AWS uses to judge an architecture. Read it before your first Associate exam."
+        },
+        {
+          "title": "Serverless Land",
+          "provider": "AWS",
+          "url": "https://serverlessland.com/",
+          "format": "Patterns & guides",
+          "duration": "Flexible",
+          "free": true,
+          "text": "Ready-made patterns for Lambda, API Gateway, EventBridge and Step Functions, with code you can deploy."
+        },
+        {
+          "title": "AWS Certified Solutions Architect – Associate",
+          "provider": "AWS Certification",
+          "url": "https://aws.amazon.com/certification/certified-solutions-architect-associate/",
+          "format": "Certification",
+          "duration": "Exam guide",
+          "free": false,
+          "text": "The most popular next step after Cloud Practitioner. Read the official exam guide and sample questions first."
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "title": "Advanced",
+      "subtitle": "Ready to specialise.",
+      "outcome": "Go deep in generative AI, ML or DevOps on AWS, and contribute back to the community.",
+      "items": [
+        {
+          "title": "Amazon Bedrock documentation",
+          "provider": "AWS Docs",
+          "url": "https://docs.aws.amazon.com/bedrock/",
+          "format": "Docs",
+          "duration": "Flexible",
+          "free": true,
+          "text": "Build generative AI apps with foundation models, knowledge bases (RAG) and agents."
+        },
+        {
+          "title": "AWS Certified AI Practitioner",
+          "provider": "AWS Certification",
+          "url": "https://aws.amazon.com/certification/certified-ai-practitioner/",
+          "format": "Certification",
+          "duration": "Exam guide",
+          "free": false,
+          "text": "Foundational AI and generative AI concepts on AWS. A good companion to our AI & ML workshops."
+        },
+        {
+          "title": "AWS Architecture Center",
+          "provider": "AWS",
+          "url": "https://aws.amazon.com/architecture/",
+          "format": "Reference architectures",
+          "duration": "Flexible",
+          "free": true,
+          "text": "Reference architectures, diagrams and best practices from real-world AWS deployments."
+        },
+        {
+          "title": "AWS re:Post",
+          "provider": "AWS",
+          "url": "https://repost.aws/",
+          "format": "Community Q&A",
+          "duration": "Ongoing",
+          "free": true,
+          "text": "AWS's community Q&A. Answer questions here to test what you know and build a public profile."
+        }
+      ]
+    }
+  ],
+  "builderId": {
+    "title": "How to create your AWS Builder ID",
+    "text": "An AWS Builder ID is a free personal profile, separate from an AWS account. It doesn't need a credit card, and it's what you sign in with on AWS Skill Builder, AWS Builder Center, PartyRock and other AWS learning tools.",
+    "steps": [
+      { "title": "Open the Builder ID page", "text": "Go to profile.aws.amazon.com and choose \"Create AWS Builder ID\"." },
+      { "title": "Use your personal email", "text": "Use an email you'll keep after graduation rather than your college ID, so your learning history stays with you." },
+      { "title": "Verify the code", "text": "AWS emails you a verification code. Enter it to confirm your address." },
+      { "title": "Set your name and password", "text": "Choose a strong password. You can turn on multi-factor authentication from your profile afterwards." },
+      { "title": "Sign in everywhere", "text": "Use the same Builder ID on Skill Builder, Builder Center and PartyRock. Bring it to our next workshop." }
+    ],
+    "url": "https://profile.aws.amazon.com/"
+  },
+  "official": [
+    { "title": "AWS Skill Builder", "url": "https://skillbuilder.aws/", "text": "AWS's learning centre, with hundreds of free digital courses." },
+    { "title": "AWS Free Tier", "url": "https://aws.amazon.com/free/", "text": "What you can try on a real AWS account at no cost, and the limits to watch." },
+    { "title": "AWS Training & Certification", "url": "https://aws.amazon.com/training/", "text": "Every certification, exam guide and learning plan in one place." },
+    { "title": "AWS Builder Center", "url": "https://builder.aws.com/", "text": "Articles, events and the global AWS builder community." }
+  ],
+  "materials": [
+    {
+      "title": "",
+      "event": "",
+      "kind": "slides",
+      "url": "",
+      "date": ""
+    }
+  ]
+}

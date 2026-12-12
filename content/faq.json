@@ -1,0 +1,43 @@
+{
+  "categories": [
+    {
+      "id": "club",
+      "title": "About the club",
+      "items": [
+        { "id": "what-is-sbg", "q": "What is the AWS Student Builder Group at DBIT?", "a": "We're a student-run tech community at Don Bosco Institute of Technology, Bengaluru, and part of the global AWS Student Builder Group programme. We run hands-on workshops, hackathons and campus-wide events so students can learn cloud by actually building with it." },
+        { "id": "official", "q": "Is the club affiliated with AWS?", "a": "We're part of the AWS Student Builder Group programme, which supports student-led communities. The club is run by DBIT students with guidance from our faculty coordinators. We don't speak for Amazon Web Services." },
+        { "id": "branch", "q": "I'm not from CSE. Is this for me?", "a": "Yes. HexaVerse CloudFest '26 ran a dedicated week for each of AI & ML, AI & DS, CSE, ISE, ECE and EEE. Cloud is everywhere, and our events are designed for every branch and year." },
+        { "id": "core-team", "q": "How is the club team organised?", "a": "A Captain and Vice Captain lead five teams: Event Management, Social Media, Club Operations, On-site Support and Technical. Each team has a faculty coordinator. See the [Team page](/team) for who's who." }
+      ]
+    },
+    {
+      "id": "events",
+      "title": "Events & workshops",
+      "items": [
+        { "id": "cost", "q": "Do events cost anything?", "a": "Workshops are usually free for DBIT students. Some competitions have a small registration fee to cover prizes and logistics, and it's always shown on the event page before you register." },
+        { "id": "laptop", "q": "Do I need my own laptop?", "a": "For hands-on workshops, yes. Bring a laptop with a modern browser. If something extra needs installing, we'll tell registered participants before day one." },
+        { "id": "aws-account", "q": "Do I need an AWS account or a credit card?", "a": "No. Most of our sessions use an **AWS Builder ID** (free, no card needed) or lab accounts we provide. See [how to create a Builder ID](/learn#builder-id)." },
+        { "id": "certificates", "q": "Do I get a certificate?", "a": "Workshop participants who attend every session get a digital certificate of participation. Competition winners are also listed in our [Hall of Fame](/hall-of-fame)." },
+        { "id": "other-colleges", "q": "Can students from other colleges attend?", "a": "Some events, like the AfterHours hackathon, are inter-college. Each event page says who it's open to." },
+        { "id": "find-out", "q": "How do I find out about upcoming events?", "a": "Check the [Events page](/events) and follow us on Instagram at @awssbg_dbit. Upcoming events show a countdown and an add-to-calendar button." }
+      ]
+    },
+    {
+      "id": "learning",
+      "title": "Learning & certification",
+      "items": [
+        { "id": "start", "q": "I'm a complete beginner. Where do I start?", "a": "Create an AWS Builder ID, then follow the Beginner path on our [Learn page](/learn). It's built almost entirely on AWS's own free training." },
+        { "id": "which-cert", "q": "Which AWS certification should I take first?", "a": "Most students start with **AWS Certified Cloud Practitioner**. If you're into AI, AWS Certified AI Practitioner is a good companion. After that, Solutions Architect – Associate is the most common next step." },
+        { "id": "slides", "q": "Where can I find slides from past workshops?", "a": "Workshop briefs, slides and recordings are collected on the [Learn page](/learn#materials) and on each event's page." }
+      ]
+    },
+    {
+      "id": "contact",
+      "title": "Getting in touch",
+      "items": [
+        { "id": "collab", "q": "We'd like to collaborate or sponsor an event. Who do we talk to?", "a": "Write to us through the [Contact page](/contact) and pick \"Collaboration\" or \"Sponsorship\"." },
+        { "id": "feedback", "q": "I attended an event. How do I give feedback?", "a": "Use the [Feedback page](/feedback). Your ratings appear, as an average, on that event's page and help us plan the next one." }
+      ]
+    }
+  ]
+}

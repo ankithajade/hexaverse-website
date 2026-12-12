@@ -1,0 +1,24 @@
+{
+  "albums": [
+    {
+      "slug": "hexaverse-cloudfest-26",
+      "title": "HexaVerse CloudFest '26",
+      "event": "hexaverse-cloudfest-26",
+      "date": "2026-09-21",
+      "cover": "01-opening-standee.jpg",
+      "description": "Six weeks of workshops, signature events and mega events across every department at DBIT.",
+      "photographer": "",
+      "captions": {
+        "01-opening-standee.jpg": "The AWS Student Builder Group standee and HexaVerse cube blocks on the DBIT campus walkway",
+        "02-inauguration-address.jpg": "A guest addresses the crowd at the HexaVerse inauguration while club members look on",
+        "03-group-photo.jpg": "Club volunteers in purple HexaVerse t-shirts with faculty and guests, gathered for a group photo",
+        "04-treasure-hunt-briefing.jpg": "A club member briefs participants with a microphone before The Convergence treasure hunt",
+        "05-treasure-hunt-teams.jpg": "Volunteers in purple stand spread across the courtyard around the HexaVerse standee and cube blocks",
+        "06-felicitation.jpg": "Students holding certificates on stage with faculty and guests at a felicitation ceremony",
+        "07-hexaverse-posters.jpg": "Two students hold up HexaVerse CloudFest '26 posters on campus",
+        "08-workshop-lab.jpg": "A packed hall of students working on laptops during a HexaVerse workshop",
+        "09-workshop-group.jpg": "Workshop participants and club volunteers pose together in a classroom"
+      }
+    }
+  ]
+}
