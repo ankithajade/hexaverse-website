@@ -1,6 +1,7 @@
 /* ─────────────────────────────────────────────────────────────────────────
    Design tokens
-   Light "engineering paper" by default; a dark theme is available from the
+   Light "engineering paper" with a blueprint language (thin lines, crop
+   marks, dimension lines, annotations) by default; a dark theme is available from the
    toggle in the nav. Every colour below is checked for WCAG AA contrast on
    the surfaces it's used on.
    ───────────────────────────────────────────────────────────────────────── */
@@ -36,8 +37,8 @@
   --orange: #ff9900;        /* decoration, or with --ink text (8.5:1) */
   --orange-ink: #9a3412;    /* orange text on light */
   --orange-soft: #fff1dc;
-  --lime: #c6f135;          /* decoration, always with --ink text (13:1) */
-  --lime-soft: #f1fccd;
+  --cyan: #0b7fa8;          /* annotation lines and labels (4.6:1 on paper) */
+  --cyan-soft: #e3f3f8;
   --violet-deep: #2a1570;   /* colour bands with white text */
   --green: #1f7a4d;
   --green-soft: #e3f4ea;
@@ -52,9 +53,9 @@
   --c-outreach: #1f7a4d;
 
   /* Type */
-  --font-display: 'Bricolage Grotesque Variable', 'Bricolage Grotesque', ui-sans-serif, system-ui, sans-serif;
-  --font-body: 'Inter Variable', 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --font-mono: 'JetBrains Mono Variable', 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --font-display: 'Archivo Variable', 'Archivo', ui-sans-serif, system-ui, sans-serif;
+  --font-body: 'IBM Plex Sans Variable', 'IBM Plex Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
 
   --step--1: clamp(0.8rem, 0.78rem + 0.1vw, 0.86rem);
   --step-0: clamp(1rem, 0.97rem + 0.15vw, 1.06rem);
@@ -67,14 +68,14 @@
   /* Space & shape */
   --gutter: clamp(16px, 2.6vw, 32px);
   --section: clamp(44px, 5.5vw, 76px);
-  --radius-sm: 5px;
-  --radius: 10px;
-  --radius-lg: 18px;
+  --radius-sm: 2px;
+  --radius: 4px;
+  --radius-lg: 6px;
   --cell: 32px;             /* grid-paper cell */
   --nav-h: 64px;
   --max: 1360px;
-  --bd: 1.5px solid var(--ink);   /* bold outline for cards and buttons */
-  --pop: var(--ink);              /* offset-shadow colour */
+  --bd: 1px solid var(--line-strong);   /* hairline outline for cards */
+  --tick: var(--ink);                   /* crop-mark colour */
 
   --shadow-1: 0 1px 0 rgba(23, 20, 31, 0.04), 0 1px 2px rgba(23, 20, 31, 0.06);
   --shadow-2: 0 1px 2px rgba(23, 20, 31, 0.05), 0 8px 24px -8px rgba(23, 20, 31, 0.14);
@@ -106,8 +107,9 @@
 
   --violet: #a58bff;
   --violet-deep: #1e1150;
-  --lime-soft: #232b0c;
-  --pop: #000;
+  --cyan: #5cc8ec;
+  --cyan-soft: #0f2630;
+  --tick: var(--ink-2);
   --violet-hover: #b9a3ff;
   --violet-bright: #8f72ff;
   --violet-soft: #2a2145;
