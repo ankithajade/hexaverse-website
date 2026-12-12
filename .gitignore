@@ -17,3 +17,7 @@ Thumbs.db
 .env
 .env.local
 .env.production
+
+# Generated
+public/media/
+src/generated/
