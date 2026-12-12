@@ -1,136 +1,132 @@
 /* ─────────────────────────────────────────────────────────────────────────
-   Design tokens: "Field Journal"
-   An editorial look: warm paper, navy ink, one vermilion accent, a soft
-   serif (Fraunces) for display and a clean grotesque (Instrument Sans) for
-   reading. A dark theme is available from the toggle in the nav. Text
-   colours are checked for WCAG AA on the surfaces they're used on.
+   Design tokens
+   Light "engineering paper" by default; a dark theme is available from the
+   toggle in the nav. Every colour below is checked for WCAG AA contrast on
+   the surfaces it's used on.
    ───────────────────────────────────────────────────────────────────────── */
 
 :root {
   color-scheme: light;
 
   /* Surfaces */
-  --bg: #f4efe6;            /* paper */
-  --bg-2: #ebe4d6;          /* deeper paper */
-  --surface: #fbf8f2;
-  --surface-2: #f7f2e9;
-  --overlay: rgba(22, 26, 44, 0.55);
+  --bg: #f6f4ef;            /* paper */
+  --bg-2: #efece4;          /* sunken paper */
+  --surface: #ffffff;
+  --surface-2: #faf9f6;
+  --overlay: rgba(23, 20, 31, 0.55);
 
   /* Ink */
-  --ink: #161a2c;
-  --ink-2: #464a5c;
-  --ink-3: #696b78;
-  --ink-inverse: #fbf8f2;
+  --ink: #17141f;
+  --ink-2: #4b4659;
+  --ink-3: #6b6578;
+  --ink-inverse: #ffffff;
 
   /* Lines */
-  --line: rgba(22, 26, 44, 0.13);
-  --line-strong: rgba(22, 26, 44, 0.3);
+  --line: rgba(23, 20, 31, 0.12);
+  --line-strong: rgba(23, 20, 31, 0.24);
+  --grid: rgba(23, 20, 31, 0.055);
+  --grid-strong: rgba(23, 20, 31, 0.09);
 
   /* Brand */
-  --accent: #c2371a;        /* vermilion: text, links, buttons (5:1 on paper) */
-  --accent-hover: #a72c12;
-  --accent-bright: #e8552e; /* decoration only */
-  --accent-soft: #f3d9cc;
-  --accent-tint: #f8e9e0;
-  --deep: #172038;          /* navy bands with paper text */
-  --deep-2: #222d4b;
-  --sun: #e9a23b;           /* stars, gold */
-  --sun-ink: #8a4b05;
-  --sun-soft: #f7e6c7;
-  --sky: #d6e2ec;
-  --sage: #dfe5d2;
-  --green: #2f6b3e;
-  --green-soft: #dfeadb;
+  --violet: #5b35d5;        /* text, buttons (7.2:1 on white) */
+  --violet-hover: #4a26bf;
+  --violet-bright: #7c5cff; /* decoration only */
+  --violet-soft: #ece7ff;
+  --violet-tint: #f4f1ff;
+  --orange: #ff9900;        /* decoration, or with --ink text (8.5:1) */
+  --orange-ink: #9a3412;    /* orange text on light */
+  --orange-soft: #fff1dc;
+  --lime: #c6f135;          /* decoration, always with --ink text (13:1) */
+  --lime-soft: #f1fccd;
+  --violet-deep: #2a1570;   /* colour bands with white text */
+  --green: #1f7a4d;
+  --green-soft: #e3f4ea;
   --red: #b42318;
-  --red-soft: #f8e1dc;
+  --red-soft: #fdecea;
 
   /* Event types */
-  --c-workshop: #2f4b9a;
-  --c-hackathon: #c2371a;
-  --c-fest: #8a3c8f;
-  --c-talk: #0f6b6b;
-  --c-outreach: #3b6a2d;
-
-  /* Old names, kept so nothing breaks */
-  --violet: var(--accent);
-  --violet-hover: var(--accent-hover);
-  --violet-soft: var(--accent-soft);
-  --violet-tint: var(--accent-tint);
-  --orange: var(--sun);
-  --orange-ink: var(--sun-ink);
-  --orange-soft: var(--sun-soft);
+  --c-workshop: #5b35d5;
+  --c-hackathon: #c2410c;
+  --c-fest: #a21caf;
+  --c-talk: #0e7490;
+  --c-outreach: #1f7a4d;
 
   /* Type */
-  --font-display: 'Fraunces Variable', 'Fraunces', ui-serif, Georgia, 'Times New Roman', serif;
-  --font-body: 'Instrument Sans Variable', 'Instrument Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: 'Bricolage Grotesque Variable', 'Bricolage Grotesque', ui-sans-serif, system-ui, sans-serif;
+  --font-body: 'Inter Variable', 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-mono: 'JetBrains Mono Variable', 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
 
   --step--1: clamp(0.8rem, 0.78rem + 0.1vw, 0.86rem);
-  --step-0: clamp(1rem, 0.97rem + 0.15vw, 1.07rem);
-  --step-1: clamp(1.14rem, 1.08rem + 0.3vw, 1.3rem);
-  --step-2: clamp(1.35rem, 1.22rem + 0.6vw, 1.75rem);
-  --step-3: clamp(1.75rem, 1.5rem + 1.25vw, 2.6rem);
-  --step-4: clamp(2.2rem, 1.75rem + 2.2vw, 3.7rem);
-  --step-5: clamp(2.8rem, 2rem + 4vw, 6rem);
+  --step-0: clamp(1rem, 0.97rem + 0.15vw, 1.06rem);
+  --step-1: clamp(1.15rem, 1.09rem + 0.3vw, 1.32rem);
+  --step-2: clamp(1.35rem, 1.22rem + 0.6vw, 1.72rem);
+  --step-3: clamp(1.7rem, 1.45rem + 1.2vw, 2.45rem);
+  --step-4: clamp(2.1rem, 1.7rem + 2vw, 3.4rem);
+  --step-5: clamp(2.6rem, 1.9rem + 3.6vw, 5.4rem);
 
   /* Space & shape */
-  --gutter: clamp(18px, 3vw, 40px);
-  --section: clamp(48px, 6vw, 88px);
-  --radius-sm: 3px;
-  --radius: 6px;
-  --radius-lg: 10px;
-  --nav-h: 68px;
-  --max: 1320px;
+  --gutter: clamp(16px, 2.6vw, 32px);
+  --section: clamp(44px, 5.5vw, 76px);
+  --radius-sm: 5px;
+  --radius: 10px;
+  --radius-lg: 18px;
+  --cell: 32px;             /* grid-paper cell */
+  --nav-h: 64px;
+  --max: 1360px;
+  --bd: 1.5px solid var(--ink);   /* bold outline for cards and buttons */
+  --pop: var(--ink);              /* offset-shadow colour */
 
-  --shadow-1: 0 1px 0 rgba(22, 26, 44, 0.05);
-  --shadow-2: 0 1px 2px rgba(22, 26, 44, 0.05), 0 14px 30px -14px rgba(22, 26, 44, 0.2);
-  --shadow-3: 0 2px 6px rgba(22, 26, 44, 0.06), 0 30px 70px -24px rgba(22, 26, 44, 0.32);
+  --shadow-1: 0 1px 0 rgba(23, 20, 31, 0.04), 0 1px 2px rgba(23, 20, 31, 0.06);
+  --shadow-2: 0 1px 2px rgba(23, 20, 31, 0.05), 0 8px 24px -8px rgba(23, 20, 31, 0.14);
+  --shadow-3: 0 2px 6px rgba(23, 20, 31, 0.06), 0 24px 60px -20px rgba(23, 20, 31, 0.28);
+  --shadow-violet: 0 10px 30px -12px rgba(91, 53, 213, 0.55);
 
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
-  --dur: 240ms;
+  --dur: 220ms;
 }
 
 :root[data-theme='dark'] {
   color-scheme: dark;
-  --bg: #10131f;
-  --bg-2: #161a29;
-  --surface: #191d2d;
-  --surface-2: #1d2233;
-  --overlay: rgba(5, 6, 12, 0.72);
+  --bg: #0f0d15;
+  --bg-2: #15121d;
+  --surface: #18151f;
+  --surface-2: #1d1a26;
+  --overlay: rgba(5, 4, 9, 0.7);
 
-  --ink: #f1ece2;
-  --ink-2: #c4bfb4;
-  --ink-3: #95918a;
-  --ink-inverse: #10131f;
+  --ink: #f2eff8;
+  --ink-2: #c4bdd3;
+  --ink-3: #9a93ab;
+  --ink-inverse: #0f0d15;
 
-  --line: rgba(241, 236, 226, 0.12);
-  --line-strong: rgba(241, 236, 226, 0.26);
+  --line: rgba(242, 239, 248, 0.12);
+  --line-strong: rgba(242, 239, 248, 0.24);
+  --grid: rgba(242, 239, 248, 0.05);
+  --grid-strong: rgba(242, 239, 248, 0.085);
 
-  --accent: #ff7a52;
-  --accent-hover: #ff9473;
-  --accent-bright: #ff7a52;
-  --accent-soft: #3a1f19;
-  --accent-tint: #24191a;
-  --deep: #0a0d17;
-  --deep-2: #141a2c;
-  --sun: #f2b552;
-  --sun-ink: #f6c26f;
-  --sun-soft: #2f2414;
-  --sky: #1c2738;
-  --sage: #1d2519;
-  --green: #7cc68f;
-  --green-soft: #142319;
-  --red: #f4877b;
-  --red-soft: #2c1615;
+  --violet: #a58bff;
+  --violet-deep: #1e1150;
+  --lime-soft: #232b0c;
+  --pop: #000;
+  --violet-hover: #b9a3ff;
+  --violet-bright: #8f72ff;
+  --violet-soft: #2a2145;
+  --violet-tint: #1d1830;
+  --orange-ink: #ffb547;
+  --orange-soft: #33240f;
+  --green: #4ade80;
+  --green-soft: #12291c;
+  --red: #f87171;
+  --red-soft: #2c1414;
 
-  --c-workshop: #8fa8ff;
-  --c-hackathon: #ff7a52;
-  --c-fest: #e094e4;
-  --c-talk: #5fd0cf;
-  --c-outreach: #9cd384;
+  --c-workshop: #a58bff;
+  --c-hackathon: #fb923c;
+  --c-fest: #e879f9;
+  --c-talk: #22d3ee;
+  --c-outreach: #4ade80;
 
   --shadow-1: 0 1px 0 rgba(0, 0, 0, 0.3);
-  --shadow-2: 0 1px 2px rgba(0, 0, 0, 0.4), 0 14px 30px -14px rgba(0, 0, 0, 0.7);
-  --shadow-3: 0 30px 70px -24px rgba(0, 0, 0, 0.85);
+  --shadow-2: 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 24px -8px rgba(0, 0, 0, 0.6);
+  --shadow-3: 0 24px 60px -20px rgba(0, 0, 0, 0.8);
+  --shadow-violet: 0 10px 30px -12px rgba(124, 92, 255, 0.6);
 }

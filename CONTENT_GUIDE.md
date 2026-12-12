@@ -150,7 +150,7 @@ Reading time is calculated automatically. `draft: true` hides the post. `event` 
 
 ## Other pages
 
-- **Home hero** (`site.json → hero`): `image` is the faded photo behind "AWS SBG DBIT" (a path inside `content/images/`).
+- **Home hero** (`site.json → hero`): `image` is the faded photo behind "AWS SBG DBIT" (a path inside `content/images/`). `marquee` is the list of words in the scrolling orange ribbon under the hero.
 - **Home stats** (`site.json → stats`): `"value": "auto"` counts events and workshops from the event files. A number shows that number. `null` hides the stat (used for participants until you have a real total).
 - **Announcement bar** (`site.json → announcement`): set `enabled: true` with `text`, plus optional `link` and `linkLabel`. Visitors can dismiss it. Changing the `id` shows it again to everyone.
 - **About** (`about.json`): `facultyMessage.quote` is empty until Mrs. Champa C H provides a message. Fill in the first milestone's `date` with the club's founding month.

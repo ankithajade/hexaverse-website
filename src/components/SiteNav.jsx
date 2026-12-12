@@ -130,7 +130,7 @@ function MobileMenu({ open, onClose }) {
               ))}
             </ol>
             <motion.div className="mobile-menu__more" {...item(PRIMARY_NAV.length)}>
-              <p className="eyebrow">more</p>
+              <p className="path-label"><span className="path-label__prefix">/</span>more</p>
               <ul role="list">
                 {MORE_NAV.map((l) => (
                   <li key={l.to}><Link to={l.to} onClick={onClose}>{l.label}</Link></li>

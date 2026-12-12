@@ -42,7 +42,7 @@ export default function Learn() {
         <section key={level.id} id={level.id} className={`section${li ? ' section--ruled' : ''}`} aria-labelledby={`${level.id}-h`}>
           <div className="container learn-level">
             <ScrollReveal className="learn-level__intro">
-              <p className="eyebrow">{level.id} path</p>
+              <p className="path-label"><span className="path-label__prefix">/</span>path/{level.id}</p>
               <div className="learn-level__title-row">
                 <h2 id={`${level.id}-h`}>{level.title}</h2>
                 <Level n={li + 1} />
@@ -82,7 +82,7 @@ export default function Learn() {
       <section id="builder-id" className="section section--sunken" aria-labelledby="bid-h">
         <div className="container builder-id">
           <ScrollReveal>
-            <p className="eyebrow">setup</p>
+            <p className="path-label"><span className="path-label__prefix">&gt;_</span>setup</p>
             <h2 id="bid-h">{resources.builderId.title}</h2>
             <p className="lead">{resources.builderId.text}</p>
             <a href={resources.builderId.url} target="_blank" rel="noopener noreferrer" className="btn btn--primary" style={{ marginTop: 24 }}>
