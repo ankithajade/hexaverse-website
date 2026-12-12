@@ -1,14 +1,22 @@
 {
-  "name": "hexaverse-website",
+  "name": "aws-sbg-dbit-website",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
+    "images": "node scripts/images.mjs",
+    "predev": "node scripts/images.mjs",
     "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview"
+    "prebuild": "node scripts/images.mjs",
+    "build": "vite build && node scripts/prerender.mjs",
+    "preview": "vite preview",
+    "lint": "eslint .",
+    "check": "npm run lint && npm run build"
   },
   "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^5.3.1",
+    "@fontsource-variable/inter": "^5.3.1",
+    "@fontsource-variable/jetbrains-mono": "^5.3.1",
     "@supabase/supabase-js": "^2.112.2",
     "exceljs": "^4.4.0",
     "motion": "^13.0.0",
@@ -21,7 +29,15 @@
     "recharts": "^3.10.1"
   },
   "devDependencies": {
+    "@eslint/js": "^10.0.1",
     "@vitejs/plugin-react": "^4.5.2",
+    "eslint": "^10.17.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.8",
+    "globals": "^17.15.0",
+    "postcss": "^8.5.35",
+    "postcss-prefix-selector": "^2.2.1",
+    "sharp": "^0.35.6",
     "vite": "^6.3.5"
   }
 }

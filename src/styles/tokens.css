@@ -1,0 +1,124 @@
+/* ─────────────────────────────────────────────────────────────────────────
+   Design tokens
+   Light "engineering paper" by default; a dark theme is available from the
+   toggle in the nav. Every colour below is checked for WCAG AA contrast on
+   the surfaces it's used on.
+   ───────────────────────────────────────────────────────────────────────── */
+
+:root {
+  color-scheme: light;
+
+  /* Surfaces */
+  --bg: #f6f4ef;            /* paper */
+  --bg-2: #efece4;          /* sunken paper */
+  --surface: #ffffff;
+  --surface-2: #faf9f6;
+  --overlay: rgba(23, 20, 31, 0.55);
+
+  /* Ink */
+  --ink: #17141f;
+  --ink-2: #4b4659;
+  --ink-3: #6b6578;
+  --ink-inverse: #ffffff;
+
+  /* Lines */
+  --line: rgba(23, 20, 31, 0.12);
+  --line-strong: rgba(23, 20, 31, 0.24);
+  --grid: rgba(23, 20, 31, 0.055);
+  --grid-strong: rgba(23, 20, 31, 0.09);
+
+  /* Brand */
+  --violet: #5b35d5;        /* text, buttons (7.2:1 on white) */
+  --violet-hover: #4a26bf;
+  --violet-bright: #7c5cff; /* decoration only */
+  --violet-soft: #ece7ff;
+  --violet-tint: #f4f1ff;
+  --orange: #ff9900;        /* decoration, or with --ink text (8.5:1) */
+  --orange-ink: #9a3412;    /* orange text on light */
+  --orange-soft: #fff1dc;
+  --green: #1f7a4d;
+  --green-soft: #e3f4ea;
+  --red: #b42318;
+  --red-soft: #fdecea;
+
+  /* Event types */
+  --c-workshop: #5b35d5;
+  --c-hackathon: #c2410c;
+  --c-fest: #a21caf;
+  --c-talk: #0e7490;
+  --c-outreach: #1f7a4d;
+
+  /* Type */
+  --font-display: 'Bricolage Grotesque Variable', 'Bricolage Grotesque', ui-sans-serif, system-ui, sans-serif;
+  --font-body: 'Inter Variable', 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono Variable', 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+
+  --step--1: clamp(0.8rem, 0.78rem + 0.1vw, 0.86rem);
+  --step-0: clamp(1rem, 0.97rem + 0.15vw, 1.06rem);
+  --step-1: clamp(1.15rem, 1.09rem + 0.3vw, 1.32rem);
+  --step-2: clamp(1.35rem, 1.22rem + 0.6vw, 1.72rem);
+  --step-3: clamp(1.7rem, 1.45rem + 1.2vw, 2.45rem);
+  --step-4: clamp(2.1rem, 1.7rem + 2vw, 3.4rem);
+  --step-5: clamp(2.6rem, 1.9rem + 3.6vw, 5.4rem);
+
+  /* Space & shape */
+  --gutter: clamp(18px, 4vw, 40px);
+  --section: clamp(72px, 10vw, 136px);
+  --radius-sm: 4px;
+  --radius: 8px;
+  --radius-lg: 14px;
+  --cell: 32px;             /* grid-paper cell */
+  --nav-h: 64px;
+  --max: 1240px;
+
+  --shadow-1: 0 1px 0 rgba(23, 20, 31, 0.04), 0 1px 2px rgba(23, 20, 31, 0.06);
+  --shadow-2: 0 1px 2px rgba(23, 20, 31, 0.05), 0 8px 24px -8px rgba(23, 20, 31, 0.14);
+  --shadow-3: 0 2px 6px rgba(23, 20, 31, 0.06), 0 24px 60px -20px rgba(23, 20, 31, 0.28);
+  --shadow-violet: 0 10px 30px -12px rgba(91, 53, 213, 0.55);
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur: 220ms;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #0f0d15;
+  --bg-2: #15121d;
+  --surface: #18151f;
+  --surface-2: #1d1a26;
+  --overlay: rgba(5, 4, 9, 0.7);
+
+  --ink: #f2eff8;
+  --ink-2: #c4bdd3;
+  --ink-3: #9a93ab;
+  --ink-inverse: #0f0d15;
+
+  --line: rgba(242, 239, 248, 0.12);
+  --line-strong: rgba(242, 239, 248, 0.24);
+  --grid: rgba(242, 239, 248, 0.05);
+  --grid-strong: rgba(242, 239, 248, 0.085);
+
+  --violet: #a58bff;
+  --violet-hover: #b9a3ff;
+  --violet-bright: #8f72ff;
+  --violet-soft: #2a2145;
+  --violet-tint: #1d1830;
+  --orange-ink: #ffb547;
+  --orange-soft: #33240f;
+  --green: #4ade80;
+  --green-soft: #12291c;
+  --red: #f87171;
+  --red-soft: #2c1414;
+
+  --c-workshop: #a58bff;
+  --c-hackathon: #fb923c;
+  --c-fest: #e879f9;
+  --c-talk: #22d3ee;
+  --c-outreach: #4ade80;
+
+  --shadow-1: 0 1px 0 rgba(0, 0, 0, 0.3);
+  --shadow-2: 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 24px -8px rgba(0, 0, 0, 0.6);
+  --shadow-3: 0 24px 60px -20px rgba(0, 0, 0, 0.8);
+  --shadow-violet: 0 10px 30px -12px rgba(124, 92, 255, 0.6);
+}

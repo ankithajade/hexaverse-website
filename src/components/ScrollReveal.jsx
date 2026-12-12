@@ -1,37 +1,15 @@
 import { useScrollReveal } from '../hooks/useScrollReveal';
 
 /**
- * ScrollReveal / ScrollFloat — React Bits "Scroll Float" entrance pattern.
- * Elements float upward (translateY 40px → 0) with an eased transition
- * and fade in as they scroll into the viewport, individually per element.
- *
- * Modes:
- *   <ScrollReveal>           — single element float reveal
- *   <ScrollReveal stagger>   — staggered children float reveal
- *
- * Respects prefers-reduced-motion: falls back to instant visibility
- * (elements simply present, no animation) via the CSS media query at
- * the bottom of styles.css.
- *
- * The CSS classes used here (.reveal, .stagger, .visible) are also
- * updated in styles.css to implement the Scroll Float motion
- * (translateY 40px → 0, spring-like cubic-bezier ease, 0.55s duration).
+ * Fades and lifts its content into place the first time it scrolls into view.
+ * `stagger` animates direct children one after another.
+ * Reduced-motion users get the content immediately (see base.css).
  */
-export default function ScrollReveal({
-  children,
-  className = '',
-  stagger = false,
-  as: Tag = 'div',
-  style,
-  id,
-}) {
+export default function ScrollReveal({ children, className = '', stagger = false, as: Tag = 'div', style, id, ...rest }) {
   const [ref, visible] = useScrollReveal();
-  const baseClass = stagger ? 'stagger' : 'reveal';
-  const visClass = visible ? ' visible' : '';
-  const combined = `${baseClass}${visClass}${className ? ' ' + className : ''}`;
-
+  const cls = `${stagger ? 'stagger' : 'reveal'}${visible ? ' visible' : ''}${className ? ` ${className}` : ''}`;
   return (
-    <Tag ref={ref} className={combined} style={style} id={id}>
+    <Tag ref={ref} className={cls} style={style} id={id} {...rest}>
       {children}
     </Tag>
   );

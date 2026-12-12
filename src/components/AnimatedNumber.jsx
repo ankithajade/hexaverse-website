@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { useInView, animate } from 'motion/react';
+import { useInView, useReducedMotion, animate } from 'motion/react';
 
 /**
  * AnimatedNumber — Motion Primitives "Animated Number" pattern.
@@ -14,19 +14,11 @@ export default function AnimatedNumber({ value }) {
   const isInView = useInView(spanRef, { once: true, margin: '-20px' });
   const [display, setDisplay] = useState(0);
   const hasAnimated = useRef(false);
+  const reduceMotion = useReducedMotion();
 
   useEffect(() => {
-    if (!isInView || hasAnimated.current) return;
+    if (reduceMotion || !isInView || hasAnimated.current) return undefined;
     hasAnimated.current = true;
-
-    const prefersReducedMotion =
-      typeof window !== 'undefined' &&
-      window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-    if (prefersReducedMotion) {
-      setDisplay(value);
-      return;
-    }
 
     // animate(from, to, options) — imperatively drives a numeric value
     const controls = animate(0, value, {
@@ -36,7 +28,7 @@ export default function AnimatedNumber({ value }) {
     });
 
     return () => controls.stop();
-  }, [isInView, value]);
+  }, [isInView, value, reduceMotion]);
 
-  return <span ref={spanRef}>{display}</span>;
+  return <span ref={spanRef}>{reduceMotion ? value : display}</span>;
 }

@@ -1,19 +1,38 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-IN" data-theme="light">
   <head>
-    <link rel="icon" type="image/png" href="/assets/favicon.png">
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>HexaVerse CloudFest '26 — AWS Student Builder Group, DBIT</title>
-    <meta name="description" content="A 6-week interdepartmental technical engagement series featuring workshops, department events, and mega events. Organized by AWS Student Builder Group, DBIT." />
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Elms+Sans:wght@100..900&family=Inter:wght@400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-    <!-- Cashfree Web Checkout SDK v3 -->
-    <script src="https://sdk.cashfree.com/js/v3/cashfree.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>AWS Student Builder Group, DBIT · Build Beyond Boundaries</title>
+    <meta name="description" content="The AWS Student Builder Group at Don Bosco Institute of Technology, Bengaluru. Students learning cloud by building real things: workshops, hackathons, fests and a community that ships." />
+    <!--seo-->
+    <meta property="og:site_name" content="AWS SBG DBIT" />
+    <meta property="og:locale" content="en_IN" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#f6f4ef" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="alternate" type="application/rss+xml" title="Builder Notes · AWS SBG DBIT" href="/rss.xml" />
+    <script>
+      // Apply the saved theme before first paint (light is the default).
+      try {
+        var t = localStorage.getItem('sbg:theme');
+        if (t === 'dark') {
+          document.documentElement.dataset.theme = 'dark';
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#0f0d15');
+        }
+      } catch (e) {}
+    </script>
   </head>
   <body>
+    <noscript>
+      <div style="padding:16px;font-family:system-ui,sans-serif;background:#17141f;color:#fff;text-align:center">
+        This site works best with JavaScript turned on. Email us at aws.sbg@dbit.co.in.
+      </div>
+    </noscript>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>

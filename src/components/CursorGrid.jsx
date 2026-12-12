@@ -4,11 +4,10 @@ const prefersReducedMotion =
   typeof window !== 'undefined' &&
   window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-const CELL_SIZE = 28;   // px — grid cell size
 const FADE_MS   = 600;  // how long a lit cell takes to fade out
 
 /**
- * CursorGrid — React Bits "Pixel Trail" pattern.
+ * CursorGrid — "pixel trail": grid cells near the cursor light up and fade.
  * Overlays a grid of small cells inside a container. When the cursor moves
  * over the container, cells near the cursor light up in the card's accent
  * colour and fade out, creating a trailing glow effect.
@@ -23,7 +22,7 @@ const FADE_MS   = 600;  // how long a lit cell takes to fade out
  *   </div>
  */
 function resolveCssColor(colorStr) {
-  if (!colorStr) return '#04788f';
+  if (!colorStr) return '#5b35d5';
   if (colorStr.startsWith('var(')) {
     const temp = document.createElement('div');
     temp.style.color = colorStr;
@@ -35,12 +34,13 @@ function resolveCssColor(colorStr) {
   return colorStr;
 }
 
-export default function CursorGrid({ color = 'var(--cyan)', targetRef = null }) {
+export default function CursorGrid({ color = 'var(--violet)', targetRef = null, cell: CELL_SIZE = 32, peak = 0.35 }) {
   const canvasRef = useRef(null);
   const activeRef = useRef(new Map()); // key: "col,row" → expiry timestamp
   const rafRef    = useRef(null);
   const isHovered = useRef(false);
   const resolvedColorRef = useRef(color);
+  const drawRef = useRef(null); // lets the frame loop call the latest draw()
 
   useEffect(() => {
     resolvedColorRef.current = resolveCssColor(color);
@@ -68,17 +68,19 @@ export default function CursorGrid({ color = 'var(--cyan)', targetRef = null }) 
       const alpha = remaining / FADE_MS;
 
       ctx.fillStyle = resolvedColorRef.current;
-      ctx.globalAlpha = alpha * 0.35; // max 35% opacity at peak
+      ctx.globalAlpha = alpha * peak;
       ctx.fillRect(col * CELL_SIZE, row * CELL_SIZE, CELL_SIZE - 1, CELL_SIZE - 1);
     }
     ctx.globalAlpha = 1;
 
     if (hasActive || isHovered.current) {
-      rafRef.current = requestAnimationFrame(draw);
+      rafRef.current = requestAnimationFrame(() => drawRef.current?.());
     } else {
       rafRef.current = null;
     }
-  }, []);
+  }, [CELL_SIZE, peak]);
+
+  useEffect(() => { drawRef.current = draw; }, [draw]);
 
   const startLoop = useCallback(() => {
     if (!rafRef.current) {
@@ -94,7 +96,6 @@ export default function CursorGrid({ color = 'var(--cyan)', targetRef = null }) 
     const ly = e.clientY - rect.top;
     const col = Math.floor(lx / CELL_SIZE);
     const row = Math.floor(ly / CELL_SIZE);
-    const key = `${col},${row}`;
     // Light up this cell and its immediate neighbours
     const now = performance.now();
     const spread = [
@@ -108,12 +109,14 @@ export default function CursorGrid({ color = 'var(--cyan)', targetRef = null }) 
       }
     }
     startLoop();
-  }, [startLoop]);
+  }, [startLoop, CELL_SIZE]);
 
   const handleMouseEnter = useCallback(() => {
     isHovered.current = true;
+    // Re-resolve so a theme switch picks up the new colour.
+    resolvedColorRef.current = resolveCssColor(color);
     startLoop();
-  }, [startLoop]);
+  }, [startLoop, color]);
 
   const handleMouseLeave = useCallback(() => {
     isHovered.current = false;
