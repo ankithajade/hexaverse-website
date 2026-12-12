@@ -1,0 +1,14 @@
+{
+  "name": "AWS Student Builder Group, DBIT",
+  "short_name": "AWS SBG DBIT",
+  "description": "Build Beyond Boundaries. The AWS Student Builder Group at Don Bosco Institute of Technology, Bengaluru.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f4ef",
+  "theme_color": "#5b35d5",
+  "icons": [
+    { "src": "/brand/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/brand/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/brand/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
