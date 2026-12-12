@@ -1,10 +1,8 @@
 import { useEffect, useState, useCallback } from 'react';
 import { useSearchParams, Link } from 'react-router-dom';
 import { verifyPayment } from '../lib/registrationService';
-import { registrationEvents } from '../data/registrationEvents';
-import Nav from '../components/Nav';
-import Footer from '../components/Footer';
-import BackButton from '../components/BackButton';
+import { registrationEvents } from './data/registrationEvents';
+import BackButton from './BackButton';
 import ScrollReveal from '../components/ScrollReveal';
 
 export default function PaymentStatusPage() {
@@ -60,7 +58,6 @@ export default function PaymentStatusPage() {
 
   return (
     <div>
-      <Nav />
 
       <div className="container" style={{ paddingTop: '90px' }}>
         <BackButton style={{ marginBottom: '12px' }} />
@@ -332,7 +329,6 @@ export default function PaymentStatusPage() {
         </ScrollReveal>
       </main>
 
-      <Footer />
     </div>
   );
 }

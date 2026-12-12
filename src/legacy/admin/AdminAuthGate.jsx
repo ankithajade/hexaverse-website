@@ -1,6 +1,5 @@
 import { useEffect, useState } from 'react';
 import { supabase } from '../../lib/supabaseClient';
-import Nav from '../../components/Nav';
 
 /**
  * AdminAuthGate — wraps admin routes with Supabase auth + admin_users role check.
@@ -101,7 +100,6 @@ export default function AdminAuthGate({ children }) {
   if (!session || !isAdmin) {
     return (
       <div style={{ minHeight: '100vh', background: 'var(--bg)', padding: '120px 16px 60px' }}>
-        <Nav />
         <div style={{ maxWidth: '440px', margin: '0 auto', background: 'var(--bg-card)', padding: '36px 28px', borderRadius: '12px', border: '1px solid var(--bg-card-border)', boxShadow: '0 8px 32px rgba(4,36,43,0.1)' }}>
           <h2 style={{ fontFamily: 'var(--font-subheading)', fontSize: '1.5rem', marginBottom: '8px' }}>Admin Console</h2>
           <p style={{ fontSize: '0.85rem', color: 'var(--text-dim)', marginBottom: '24px' }}>

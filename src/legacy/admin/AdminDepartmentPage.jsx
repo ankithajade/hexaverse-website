@@ -2,7 +2,7 @@ import { useEffect, useState, useMemo, Fragment, useCallback } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { FiPlus, FiChevronUp, FiChevronDown, FiAlertTriangle } from 'react-icons/fi';
 import { supabase } from '../../lib/supabaseClient';
-import { departments } from '../../data/departments';
+import { departments } from '../data/departments';
 import TeamEditModal from './TeamEditModal';
 import AddTeamModal from './AddTeamModal';
 import WorkshopEditModal from './WorkshopEditModal';
