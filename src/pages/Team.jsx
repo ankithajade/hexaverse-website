@@ -16,7 +16,7 @@ function FacultyLead({ f }) {
     <ScrollReveal className="fac-lead">
       <Avatar person={f} size="xl" />
       <div className="fac-lead__body">
-        <span className="sticker sticker--lime fac-lead__tag" style={{ '--tilt': '-3deg' }}>faculty lead</span>
+        <p className="path-label fac-lead__tag"><span>Faculty Lead</span></p>
         <h2 id="fac-title" className="fac-lead__name">{f.name}</h2>
         <p className="fac-lead__text">
           Our Faculty Lead at Don Bosco Institute of Technology, who mentors the student crew behind every workshop, hackathon and fest.
@@ -67,7 +67,7 @@ function Roster({ data }) {
         })}
       </div>
       {empty && (
-        <p className="org-note mono"><span className="accent">note:</span> the student roster for {data.academicYear} is being finalised. Check back soon.</p>
+        <p className="org-note">The student roster for {data.academicYear} is being finalised. Check back soon.</p>
       )}
     </>
   );

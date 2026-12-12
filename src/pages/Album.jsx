@@ -37,7 +37,7 @@ export default function Album() {
           <PhotoGrid photos={album.photos} title={album.title} />
           {others.length > 0 && (
             <div className="album-more">
-              <p className="path-label"><span className="path-label__prefix">/</span>more albums</p>
+              <p className="path-label"><span>More albums</span></p>
               <div className="cluster">{others.map((a) => <Link key={a.slug} className="chip" to={`/gallery/${a.slug}`}>{a.title}</Link>)}</div>
             </div>
           )}
