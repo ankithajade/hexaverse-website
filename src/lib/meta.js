@@ -60,7 +60,7 @@ export function createMeta(site, mediaFn = () => null) {
       },
     }),
     eventPart: (e, p) => page(`${p.title} · ${e.title}`, p.summary, `/events/${e.slug}/${p.slug}`, { image: p.image || img(e.cover) }),
-    team: () => page('Team', 'Meet the faculty coordinators and student crew behind the AWS Student Builder Group at DBIT.', '/team'),
+    team: () => page('Team', 'Meet the Faculty Lead and student crew behind the AWS Student Builder Group at DBIT.', '/team'),
     gallery: () => page('Gallery', 'Photos from our workshops, hackathons and fests.', '/gallery'),
     album: (a) => page(`${a.title} · Gallery`, a.description || `Photos from ${a.title}.`, `/gallery/${a.slug}`, { image: a.cover?.og || DEFAULT_OG }),
     learn: () => page('Learn', 'Beginner-to-advanced AWS learning paths, how to create an AWS Builder ID, free official AWS training and our workshop materials.', '/learn'),

@@ -96,10 +96,10 @@ export default function About() {
                 </blockquote>
               ) : (
                 <p className="lead">
-                  {lead.name} guides the club and its Event Management team, working with four faculty coordinators who each mentor one of our student teams.
+                  {lead.name} is the club's Faculty Lead and mentors the student crew that runs every event.
                 </p>
               )}
-              <Link to="/team" className="btn btn--text" style={{ paddingLeft: 0, marginTop: 16 }}>Meet all faculty coordinators <FiArrowRight aria-hidden="true" /></Link>
+              <Link to="/team" className="btn btn--text" style={{ paddingLeft: 0, marginTop: 16 }}>Meet the team <FiArrowRight aria-hidden="true" /></Link>
             </ScrollReveal>
           </div>
         </section>

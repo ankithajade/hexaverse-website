@@ -86,7 +86,7 @@ To add AfterHours or PES Mandya details, open `afterhours-1-0.json` or `faculty-
 
 ## Team (`content/team/current.json`)
 
-The structure follows the club: **faculty → Captain → Vice Captain → 5 teams**. Each team has a **Team Lead** (core member), then **Co-Leads**, **special roles** and **members** (associate members). The site adds the Core and Associate badges.
+The site shows one **Faculty Lead** (Mrs. Champa C H), then the student crew: **Captain → Vice Captain → 5 teams**. Other faculty and teams' faculty are not listed. Each team has a **Team Lead** (core member), then **Co-Leads**, **special roles** and **members** (associate members). The site adds the Core and Associate badges.
 
 A person looks like this:
 
@@ -96,7 +96,7 @@ A person looks like this:
 
 - Fill in `captain`, `viceCaptain` and each team's `lead`. Add people to `coLeads`, `members` and `specialRoles`. Special roles need their own `role`, e.g. `"Design Lead"`.
 - Photos go in `content/images/team/<year>/`. Use square photos, at least 400×400. Without a photo, the person's initials are shown.
-- Faculty entries also accept `email`. The person with `"isLead": true` is featured on the About and Contact pages.
+- `faculty` holds only the Faculty Lead (`"isLead": true`), who is featured on the Home, About, Team and Contact pages. The entry also accepts `photo`, `email` and `linkedin`.
 
 **At the start of a new academic year:** copy `current.json` to `team/archive/2026-27.json`, then update `current.json`. Past years appear under "Past teams" and in the year selector on the Team page.
 
@@ -150,6 +150,7 @@ Reading time is calculated automatically. `draft: true` hides the post. `event` 
 
 ## Other pages
 
+- **Home hero** (`site.json → hero`): `image` is the faded photo behind "AWS SBG DBIT" (a path inside `content/images/`). `marquee` is the list of words in the scrolling orange ribbon under the hero.
 - **Home stats** (`site.json → stats`): `"value": "auto"` counts events and workshops from the event files. A number shows that number. `null` hides the stat (used for participants until you have a real total).
 - **Announcement bar** (`site.json → announcement`): set `enabled: true` with `text`, plus optional `link` and `linkLabel`. Visitors can dismiss it. Changing the `id` shows it again to everyone.
 - **About** (`about.json`): `facultyMessage.quote` is empty until Mrs. Champa C H provides a message. Fill in the first milestone's `date` with the club's founding month.

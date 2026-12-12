@@ -5,9 +5,9 @@
       "title": "About the club",
       "items": [
         { "id": "what-is-sbg", "q": "What is the AWS Student Builder Group at DBIT?", "a": "We're a student-run tech community at Don Bosco Institute of Technology, Bengaluru, and part of the global AWS Student Builder Group programme. We run hands-on workshops, hackathons and campus-wide events so students can learn cloud by actually building with it." },
-        { "id": "official", "q": "Is the club affiliated with AWS?", "a": "We're part of the AWS Student Builder Group programme, which supports student-led communities. The club is run by DBIT students with guidance from our faculty coordinators. We don't speak for Amazon Web Services." },
+        { "id": "official", "q": "Is the club affiliated with AWS?", "a": "We're part of the AWS Student Builder Group programme, which supports student-led communities. The club is run by DBIT students with guidance from our Faculty Lead, Mrs. Champa C H. We don't speak for Amazon Web Services." },
         { "id": "branch", "q": "I'm not from CSE. Is this for me?", "a": "Yes. HexaVerse CloudFest '26 ran a dedicated week for each of AI & ML, AI & DS, CSE, ISE, ECE and EEE. Cloud is everywhere, and our events are designed for every branch and year." },
-        { "id": "core-team", "q": "How is the club team organised?", "a": "A Captain and Vice Captain lead five teams: Event Management, Social Media, Club Operations, On-site Support and Technical. Each team has a faculty coordinator. See the [Team page](/team) for who's who." }
+        { "id": "core-team", "q": "How is the club team organised?", "a": "A Captain and Vice Captain lead five teams: Event Management, Social Media, Club Operations, On-site Support and Technical. Mrs. Champa C H is our Faculty Lead. See the [Team page](/team) for who's who." }
       ]
     },
     {

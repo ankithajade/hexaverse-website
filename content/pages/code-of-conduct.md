@@ -21,7 +21,7 @@ Harassment, discrimination, intimidation, unwanted photography or contact, sexua
 
 ## If something happens
 
-Talk to any club member with a volunteer badge, or a faculty coordinator, straight away. You can also write to us through the [contact page](/contact). We'll treat every report seriously and confidentially.
+Talk to any club member with a volunteer badge, or our Faculty Lead, straight away. You can also write to us through the [contact page](/contact). We'll treat every report seriously and confidentially.
 
 Organisers may take any action they think is appropriate, from a warning to removal from an event and future events, in line with DBIT's policies.
 

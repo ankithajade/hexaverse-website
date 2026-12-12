@@ -10,23 +10,25 @@ import EmptyState from '../components/EmptyState';
 
 const yearSlug = (y) => String(y).replace(/[–—]/g, '-');
 
-function FacultyCard({ f }) {
+/** The club's Faculty Lead, featured once at the top of the page. */
+function FacultyLead({ f }) {
   return (
-    <article className={`fac${f.isLead ? ' fac--lead' : ''}`}>
+    <ScrollReveal className="fac-lead">
       <Avatar person={f} size="xl" />
-      <div className="fac__body">
-        {f.isLead && <span className="fac__tag mono">faculty lead</span>}
-        <h3 className="fac__name">{f.name}</h3>
-        <p className="fac__role">{f.role}</p>
-        {f.department && <p className="fac__dept mono">{f.department}</p>}
+      <div className="fac-lead__body">
+        <span className="sticker sticker--lime fac-lead__tag" style={{ '--tilt': '-3deg' }}>faculty lead</span>
+        <h2 id="fac-title" className="fac-lead__name">{f.name}</h2>
+        <p className="fac-lead__text">
+          Our Faculty Lead at Don Bosco Institute of Technology, who mentors the student crew behind every workshop, hackathon and fest.
+        </p>
         {(f.linkedin || f.email) && (
-          <p className="fac__links">
+          <p className="fac-lead__links">
             {f.email && <a className="link" href={`mailto:${f.email}`}>Email</a>}
             {f.linkedin && <a className="link" href={f.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>}
           </p>
         )}
       </div>
-    </article>
+    </ScrollReveal>
   );
 }
 
@@ -53,10 +55,7 @@ function Roster({ data }) {
             <ScrollReveal as="section" key={t.id} id={t.id} className="org-team" aria-labelledby={`${t.id}-h`}>
               <header className="org-team__head">
                 <span className="org-team__num mono">{String(i + 1).padStart(2, '0')}</span>
-                <div>
-                  <h3 id={`${t.id}-h`} className="org-team__name">{t.name}</h3>
-                  {t.faculty && <p className="org-team__fac mono">faculty: {t.faculty}</p>}
-                </div>
+                <h3 id={`${t.id}-h`} className="org-team__name">{t.name}</h3>
               </header>
               {t.blurb && <p className="org-team__blurb muted">{t.blurb}</p>}
               <div className="org-team__people">
@@ -80,13 +79,15 @@ export default function Team() {
   const years = [team, ...teamArchive];
   const selected = years.find((y) => yearSlug(y.academicYear) === params.get('year')) || team;
   const isCurrent = selected === team;
+  // Only the Faculty Lead is listed; older archive files may not have one.
+  const lead = (selected.faculty || []).find((f) => f.isLead);
 
   return (
     <>
       <PageHeader
         path="team"
         title="The people behind the builds."
-        lead="Faculty coordinators who guide us, and a student crew of five teams that plans, designs, runs and supports every event."
+        lead="A student crew of five teams that plans, designs, runs and supports every event, guided by our Faculty Lead."
         aside={years.length > 1 && (
           <div className="year-switch">
             <label htmlFor="year" className="mono muted">academic year</label>
@@ -102,20 +103,13 @@ export default function Team() {
         )}
       />
 
-      {selected.faculty?.length > 0 && (
-        <section className="section" aria-labelledby="fac-title">
-          <div className="container">
-            <SectionHeader id="fac-title" label="faculty" title="Faculty coordinators">
-              Each of our five teams is mentored by a faculty coordinator from DBIT.
-            </SectionHeader>
-            <ScrollReveal stagger className="fac-grid">
-              {selected.faculty.map((f) => <FacultyCard key={f.name} f={f} />)}
-            </ScrollReveal>
-          </div>
+      {lead && (
+        <section className="section section--tight" aria-labelledby="fac-title">
+          <div className="container"><FacultyLead f={lead} /></div>
         </section>
       )}
 
-      <section className="section section--ruled" aria-labelledby="crew-title">
+      <section className="section section--sunken" aria-labelledby="crew-title">
         <div className="container">
           <SectionHeader
             id="crew-title"
