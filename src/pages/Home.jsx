@@ -1,12 +1,13 @@
 import { useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { FiArrowUpRight, FiBookOpen, FiChevronLeft, FiChevronRight, FiMapPin, FiTool, FiUsers } from 'react-icons/fi';
-import { site, about, stats, upcomingEvents, pastEvents, team, albums, posts, getEvent, media, truncate } from '../lib/content';
+import { site, about, stats, upcomingEvents, pastEvents, team, albums, posts, getEvent, media } from '../lib/content';
 import { formatDateRange, formatTimeRange, formatDate } from '../lib/format';
 import { metaFor } from '../lib/meta-runtime';
 import { useSeo } from '../lib/seo';
 import { useAllRatings } from '../lib/ratings';
 import { useNow } from '../hooks/useNow';
+import { useMediaQuery } from '../hooks/useMediaQuery';
 import SectionHeader from '../components/SectionHeader';
 import ScrollReveal from '../components/ScrollReveal';
 import AnimatedNumber from '../components/AnimatedNumber';
@@ -18,6 +19,7 @@ import AddToCalendar from '../components/AddToCalendar';
 import Img from '../components/Img';
 import { Avatar } from '../components/Person';
 import SbgMark from '../components/SbgMark';
+import AccordionGallery from '../components/bits/AccordionGallery';
 
 /* ── Hero ──────────────────────────────────────────────────────────────── */
 
@@ -250,22 +252,36 @@ function TeamTeaser() {
 
 /* ── Gallery teaser ────────────────────────────────────────────────────── */
 
-const POLAROID_TILT = [-6, 4, -2, 7, -4];
-
 function GalleryTeaser() {
-  const photos = albums.flatMap((a) => a.photos.map((p) => ({ ...p, album: a }))).slice(0, 5);
+  const narrow = useMediaQuery('(max-width: 640px)');
+  const photos = albums.flatMap((a) => a.photos.map((p) => ({ ...p, album: a }))).slice(0, 7);
   if (photos.length < 3) return null;
+  const items = photos.map((p) => ({
+    image: p.src,
+    label: p.label,
+    alt: p.alt,
+    link: `/gallery/${p.album.slug}`,
+  }));
   return (
     <section className="section gallery-teaser" aria-labelledby="gal-title">
       <div className="container">
         <SectionHeader id="gal-title" title="Photos from our events" action={<Link to="/gallery" className="btn btn--ghost">Open the gallery</Link>} />
-        <ScrollReveal stagger className="polaroids">
-          {photos.map((p, i) => (
-            <Link key={p.ref} to={`/gallery/${p.album.slug}`} className={`polaroid polaroid--${i + 1}`} style={{ '--tilt': `${POLAROID_TILT[i]}deg` }}>
-              <Img src={p} alt={p.alt} sizes="(min-width: 900px) 30vw, 50vw" ratio="4 / 3" />
-              <span className="polaroid__cap">{p.caption ? truncate(p.caption, 46) : p.album.title}</span>
-            </Link>
-          ))}
+        <ScrollReveal>
+          <AccordionGallery
+            className="home-accordion"
+            items={items}
+            defaultIndex={2}
+            orientation={narrow ? 'vertical' : 'horizontal'}
+            expandRatio={narrow ? 0.5 : 0.46}
+            height={narrow ? 380 : 480}
+            gap={8}
+            radius={6}
+            tilt={4}
+            parallax={0.4}
+            overlayColor="#17141f"
+            accentColor="#ffc65c"
+            textColor="#ffffff"
+          />
         </ScrollReveal>
       </div>
     </section>

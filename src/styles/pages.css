@@ -129,20 +129,13 @@
   .team-teaser { grid-template-columns: 1fr; }
 }
 
-/* ── Home: polaroid gallery ────────────────────────────────────────────── */
-.polaroids { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0; padding: 18px 10px 30px; }
-.polaroid { position: relative; display: block; padding: 10px 10px 0; background: #fff; border: 1.5px solid #17141f; border-radius: 4px; box-shadow: 0 14px 30px -14px rgba(23,20,31,0.45); color: #17141f; transform: rotate(var(--tilt)); margin-inline: -8px; transition: transform 320ms var(--ease-out), box-shadow 320ms var(--ease-out); }
-.stagger.visible > .polaroid { transform: rotate(var(--tilt)); }
-.polaroid:nth-child(even) { margin-top: 36px; }
-.polaroid:hover, .stagger.visible > .polaroid:hover { transform: rotate(0deg) translateY(-10px) scale(1.06); z-index: 3; box-shadow: 0 26px 50px -18px rgba(23,20,31,0.55); }
-.polaroid .img { border-radius: 2px; }
-.polaroid__cap { display: block; padding: 10px 2px 12px; font-size: 0.82rem; line-height: 1.35; color: #4b4659; min-height: 3.2em; }
-@media (max-width: 900px) {
-  .polaroids { grid-template-columns: repeat(2, 1fr); gap: 18px 10px; }
-  .polaroid { margin-inline: 0; }
-  .polaroid:nth-child(even) { margin-top: 24px; }
-  .polaroid--5 { display: none; }
-}
+/* ── Home: photo accordion (React Bits AccordionGallery) ───────────────── */
+.home-accordion .ag-panel { background: #17141f; box-shadow: none; border: 1px solid var(--line-strong); }
+.home-accordion .ag-panel:focus-visible { box-shadow: 0 0 0 3px var(--violet); }
+.home-accordion .ag-panel__bar { box-shadow: none; width: 4px; border-radius: 0; }
+.home-accordion.accordion-gallery--vertical { height: 600px !important; }
+.home-accordion.accordion-gallery--vertical .ag-panel { min-height: 0; }
+.home-accordion .ag-panel__text { font-weight: 700; font-size: clamp(1.05rem, 0.9rem + 0.6vw, 1.45rem); letter-spacing: -0.01em; text-shadow: 0 1px 10px rgba(0, 0, 0, 0.45); }
 
 /* ── Home: blog feature ────────────────────────────────────────────────── */
 .note-feature { display: grid; grid-template-columns: 1fr 1fr; background: var(--surface); border: var(--bd); border-radius: var(--radius-lg); overflow: hidden; transition: transform 260ms var(--ease-out), box-shadow 260ms var(--ease-out); }
@@ -436,23 +429,23 @@
 
 /* ── Gallery ───────────────────────────────────────────────────────────── */
 .gallery-count { font-size: 0.85rem; }
-.albums { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); gap: 24px; }
-.album-card { position: relative; display: grid; gap: 16px; padding: 12px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); transition: transform 300ms var(--ease-out), box-shadow 300ms, border-color var(--dur); }
-.album-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-2); border-color: var(--line-strong); }
-.album-card__stack { position: relative; border-radius: var(--radius); overflow: hidden; }
-.album-card__stack > .img img { transition: transform 800ms var(--ease-out), opacity 500ms; }
-.album-card:hover .album-card__stack > .img img { transform: scale(1.04); }
-.album-card__thumbs { position: absolute; right: 10px; bottom: 10px; display: flex; }
-.album-card__thumbs .img { width: 56px; border: 2px solid var(--surface); border-radius: 6px; box-shadow: var(--shadow-1); transition: transform 400ms var(--ease-out); }
-.album-card__thumbs .img + .img { margin-left: -18px; }
-.album-card:hover .album-card__thumbs .img:nth-child(1) { transform: translateX(-16px) rotate(-6deg); }
-.album-card:hover .album-card__thumbs .img:nth-child(2) { transform: translateX(-8px) rotate(3deg); }
-.album-card__body { padding: 0 8px 8px; display: grid; gap: 6px; }
-.album-card__title { font-size: var(--step-2); }
-.album-card__meta { font-size: 0.78rem; }
-.album-card__arrow { position: absolute; right: 20px; bottom: 22px; color: var(--violet); opacity: 0; transition: opacity var(--dur); }
-.album-card:hover .album-card__arrow { opacity: 1; }
-.gallery-note { margin-top: 40px; font-size: 0.88rem; }
+.albums { list-style: none; padding: 0; display: grid; gap: clamp(40px, 6vw, 80px); }
+/* Each album is a manila folder (React Bits Folder) with its details beside it.
+   The desk leaves room above and to the sides for the photos to fan out. */
+.album-row { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 56px); align-items: center; }
+.album-row__desk { display: grid; justify-items: center; gap: 18px; padding: clamp(150px, 16vw, 230px) 0 8px; }
+.album-row__hint { font-size: 0.9rem; color: var(--ink-3); text-align: center; }
+.album-row__body { display: grid; gap: 12px; align-content: center; }
+.album-row__title { font-size: var(--step-4); }
+.album-row__title a:hover { color: var(--violet); }
+.album-row__meta { font-size: 0.95rem; }
+.album-row__text { color: var(--ink-2); font-size: var(--step-1); max-width: 46ch; }
+.album-row .cluster { margin-top: 8px; }
+.album-row .folder-tab-text { font-family: var(--font-body); font-weight: 700; }
+@media (max-width: 760px) {
+  .album-row { grid-template-columns: 1fr; }
+  .album-row__desk { padding-top: 180px; }
+}
 .album-meta { margin-top: 18px; font-size: 0.82rem; }
 .album-event { margin-top: 14px; }
 .album-more { margin-top: 56px; padding-top: 28px; border-top: 1px solid var(--line); }

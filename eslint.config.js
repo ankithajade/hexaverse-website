@@ -40,6 +40,14 @@ export default [
     },
   },
 
+  // Components copied from React Bits (reactbits.dev). They keep the latest
+  // props in refs during render on purpose; kept close to upstream so they
+  // are easy to update.
+  {
+    files: ['src/components/bits/**/*.{js,jsx}'],
+    rules: { 'react-hooks/refs': 'off' },
+  },
+
   // Node scripts and config
   {
     files: ['scripts/**/*.mjs', '*.config.js'],

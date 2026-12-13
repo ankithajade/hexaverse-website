@@ -1,54 +1,63 @@
 import { Link } from 'react-router-dom';
-import { FiArrowUpRight } from 'react-icons/fi';
 import { albums, getEvent, site } from '../lib/content';
 import { formatDate, plural } from '../lib/format';
 import { metaFor } from '../lib/meta-runtime';
 import { useSeo } from '../lib/seo';
 import PageHeader from '../components/PageHeader';
-import ScrollReveal from '../components/ScrollReveal';
-import Img from '../components/Img';
+import Folder from '../components/bits/Folder';
+import { useMediaQuery } from '../hooks/useMediaQuery';
 import EmptyState from '../components/EmptyState';
 
 export default function Gallery() {
   useSeo(metaFor.gallery());
   const total = albums.reduce((n, a) => n + a.photos.length, 0);
+  const narrow = useMediaQuery('(max-width: 760px)');
   return (
     <>
       <PageHeader
         path="gallery"
         title="Gallery"
         lead="Moments from our workshops, hackathons and fests. Spot yourself? Tag us."
-        aside={total > 0 && <p className="mono muted gallery-count">{plural(albums.length, 'album')} · {plural(total, 'photo')}</p>}
+        aside={total > 0 && <p className="mono muted gallery-count">{plural(albums.length, 'album')}, {plural(total, 'photo')}</p>}
       />
       <section className="section section--tight">
         <div className="container">
           {albums.length === 0 ? (
-            <EmptyState title="No albums yet" command="ls ./gallery">Photos from our next event will land here.</EmptyState>
+            <EmptyState title="No albums yet">Photos from our next event will land here.</EmptyState>
           ) : (
-            <ScrollReveal stagger as="ul" role="list" className="albums">
+            <ul role="list" className="albums">
               {albums.map((a) => {
                 const ev = a.event ? getEvent(a.event) : null;
-                const preview = a.photos.filter((p) => p !== a.cover).slice(0, 3);
                 return (
-                  <li key={a.slug}>
-                    <Link to={`/gallery/${a.slug}`} className="album-card">
-                      <div className="album-card__stack">
-                        {a.cover && <Img src={a.cover} alt="" sizes="(min-width: 900px) 40vw, 100vw" ratio="4 / 3" />}
-                        <div className="album-card__thumbs" aria-hidden="true">
-                          {preview.map((p) => <Img key={p.ref} src={p} alt="" sizes="120px" ratio="1 / 1" />)}
-                        </div>
+                  <li key={a.slug} className="album-row">
+                    <div className="album-row__desk">
+                      <Folder
+                        label={a.title}
+                        items={a.photos.slice(0, 6).map((p) => ({ image: p.src, alt: p.alt, title: p.label || p.alt }))}
+                        color="#d7a75a"
+                        paperColor="#fffdf8"
+                        theme="light"
+                        tabPosition="left"
+                        layout={narrow ? 'stack' : 'spread'}
+                        size={narrow ? 1 : 1.25}
+                        tilt={0.35}
+                        bounce={0.3}
+                      />
+                      <p className="album-row__hint">{narrow ? 'Tap' : 'Click'} the folder to open it. Pull a photo out to look closer.</p>
+                    </div>
+                    <div className="album-row__body">
+                      <h2 className="album-row__title"><Link to={`/gallery/${a.slug}`}>{a.title}</Link></h2>
+                      <p className="mono muted album-row__meta">{plural(a.photos.length, 'photo')}{a.date ? `, ${formatDate(a.date, { month: 'long', year: 'numeric' })}` : ''}{ev ? `, ${ev.type}` : ''}</p>
+                      {a.description && <p className="album-row__text">{a.description}</p>}
+                      <div className="cluster">
+                        <Link to={`/gallery/${a.slug}`} className="btn btn--primary">See all {a.photos.length} photos</Link>
+                        {ev && <Link to={`/events/${ev.slug}`} className="btn btn--ghost">About the event</Link>}
                       </div>
-                      <div className="album-card__body">
-                        <h2 className="album-card__title">{a.title}</h2>
-                        <p className="mono muted album-card__meta">{plural(a.photos.length, 'photo')}{a.date ? ` · ${formatDate(a.date, { month: 'short', year: 'numeric' })}` : ''}{ev ? ` · ${ev.type}` : ''}</p>
-                        {a.description && <p className="muted">{a.description}</p>}
-                      </div>
-                      <FiArrowUpRight className="album-card__arrow" aria-hidden="true" />
-                    </Link>
+                    </div>
                   </li>
                 );
               })}
-            </ScrollReveal>
+            </ul>
           )}
           {site.socials[0]?.url && (
             <p className="gallery-note muted">
