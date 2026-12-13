@@ -11,7 +11,7 @@ content/
 ├── events/*.json           one file per event
 ├── team/current.json       this year's faculty and student crew
 ├── team/archive/*.json     past years' crews (one file per academic year)
-├── gallery.json            album titles, descriptions and photo captions (alt text)
+├── gallery.json            album titles, descriptions, photo captions (alt text) and short labels
 ├── images/                 all photos (they are resized and optimised automatically)
 ├── blog/*.md               Builder Notes posts
 ├── pages/*.md              Code of Conduct and Privacy
@@ -115,11 +115,12 @@ Every folder in `content/images/gallery/` becomes an album, even if it isn't lis
   "cover": "01-kickoff.jpg",
   "description": "24 hours of building.",
   "photographer": "Name",
-  "captions": { "01-kickoff.jpg": "Teams settling in at the start of the hackathon" }
+  "captions": { "01-kickoff.jpg": "Teams settling in at the start of the hackathon" },
+  "labels": { "01-kickoff.jpg": "Kickoff" }
 }
 ```
 
-**Captions are the photo's alt text** for people using screen readers, so describe what's in the photo. Setting `event` makes the photos show up on that event's page too.
+**Captions are the photo's alt text** for people using screen readers, so describe what's in the photo. **Labels** are optional two- or three-word titles shown on the photo strip on the home page; without one, the photo gets no title there. Setting `event` makes the photos show up on that event's page too.
 
 ---
 

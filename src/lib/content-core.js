@@ -244,7 +244,8 @@ export function buildAlbums(gallery, manifest, media) {
       const photos = files.map((file) => {
         const ref = `gallery/${slug}/${file}`;
         const caption = a.captions?.[file] || '';
-        return { file, ref, caption, alt: caption || `${title}: ${humanise(file.replace(/\.[a-z]+$/i, '').replace(/^\d+[-_]/, ''))}`, ...media(ref) };
+        const label = a.labels?.[file] || '';
+        return { file, ref, caption, label, alt: caption || `${title}: ${humanise(file.replace(/\.[a-z]+$/i, '').replace(/^\d+[-_]/, ''))}`, ...media(ref) };
       });
       const coverFile = a.cover && files.includes(a.cover) ? a.cover : files[0];
       return {
