@@ -68,7 +68,7 @@ export function EventCover({ event, sizes = '(min-width: 900px) 33vw, 100vw', ea
         ))}
         {spark && <rect x={spark.x + 0.06} y={spark.y + 0.06} width="0.88" height="0.88" fill="var(--orange)" />}
       </svg>
-      <span className="event-cover__label mono">/{event.type}</span>
+      <span className="event-cover__label">{event.type}</span>
     </div>
   );
 }

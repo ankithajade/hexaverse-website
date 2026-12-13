@@ -1,9 +1,14 @@
-/** Mono, terminal-style eyebrow label: `/events`, `>_ build`, `01 / learn`. */
-export default function PathLabel({ children, prefix = '/', as: Tag = 'p', className = '', tone }) {
+/** A small sentence-case label, e.g. "events/past" renders as "Events, past". */
+function words(text) {
+  if (typeof text !== 'string') return text;
+  const t = text.replace(/[-_]/g, ' ').split('/').filter(Boolean).join(', ');
+  return t.charAt(0).toUpperCase() + t.slice(1);
+}
+
+export default function PathLabel({ children, as: Tag = 'p', className = '', tone }) {
   return (
     <Tag className={`path-label${tone ? ` path-label--${tone}` : ''} ${className}`.trim()}>
-      {prefix && <span className="path-label__prefix" aria-hidden="true">{prefix}</span>}
-      <span>{children}</span>
+      <span>{words(children)}</span>
     </Tag>
   );
 }

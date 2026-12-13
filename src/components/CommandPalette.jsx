@@ -85,7 +85,6 @@ export default function CommandPalette({ open, onClose }) {
             transition={{ duration: 0.2, ease: [0.16, 1, 0.3, 1] }}
           >
             <div className="palette__input">
-              <span className="palette__prompt mono" aria-hidden="true">&gt;_</span>
               <input
                 ref={inputRef}
                 value={query}
@@ -105,7 +104,7 @@ export default function CommandPalette({ open, onClose }) {
             <ul id="palette-results" className="palette__list" role="listbox" ref={listRef} aria-label="Results">
               {results.length === 0 && (
                 <li className="palette__empty mono" role="presentation">
-                  <span className="accent">grep:</span> no matches for &ldquo;{query}&rdquo;. Try &ldquo;workshop&rdquo; or &ldquo;hackathon&rdquo;.
+                  No matches for &ldquo;{query}&rdquo;. Try &ldquo;workshop&rdquo; or &ldquo;hackathon&rdquo;.
                 </li>
               )}
               {results.map((item, i) => {

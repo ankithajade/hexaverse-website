@@ -15,7 +15,6 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
-  font-feature-settings: 'cv11', 'ss01';
   overflow-x: clip;
 }
 img, picture, svg, video, canvas { display: block; max-width: 100%; }
@@ -40,7 +39,7 @@ html.theme-ready body, html.theme-ready .surface-t { transition: background-colo
 .skip-link {
   position: fixed; left: 12px; top: -100px; z-index: 1000;
   padding: 10px 16px; background: var(--ink); color: var(--bg);
-  font-family: var(--font-mono); font-size: 0.85rem; border-radius: var(--radius);
+  font-size: 0.9rem; font-weight: 600; border-radius: var(--radius);
 }
 .skip-link:focus { top: 12px; }
 .sr-only {
@@ -80,42 +79,36 @@ html.theme-ready body, html.theme-ready .surface-t { transition: background-colo
 .band { position: relative; isolation: isolate; border-block: var(--bd); }
 .band--violet { background: var(--violet-deep); color: #fff; }
 .band--ink { background: #17141f; color: #f6f4ef; }
-.band--lime { background: var(--lime); color: #17141f; }
 .band--orange { background: var(--orange); color: #17141f; }
 .band--violet .lead, .band--ink .lead { color: rgba(255, 255, 255, 0.78); }
-.band--lime .lead, .band--orange .lead { color: #2b2733; }
+.band--orange .lead { color: #2b2733; }
 .band--violet .muted, .band--ink .muted { color: rgba(255, 255, 255, 0.62); }
-.band--violet .accent, .band--ink .accent { color: var(--lime); }
-.band--violet .path-label, .band--ink .path-label { background: var(--lime); color: #17141f; border-color: #17141f; }
-.band--violet .path-label__prefix, .band--ink .path-label__prefix { color: #17141f; }
+.band--violet .accent, .band--ink .accent { color: var(--sun); }
+.band--violet .path-label, .band--ink .path-label { color: var(--sun); }
 .band--grid::before {
   content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none;
   background-image: linear-gradient(rgba(255,255,255,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.06) 1px, transparent 1px);
   background-size: var(--cell) var(--cell);
 }
-.band--lime.band--grid::before, .band--orange.band--grid::before { background-image: linear-gradient(rgba(23,20,31,0.08) 1px, transparent 1px), linear-gradient(90deg, rgba(23,20,31,0.08) 1px, transparent 1px); }
+.band--orange.band--grid::before { background-image: linear-gradient(rgba(23,20,31,0.08) 1px, transparent 1px), linear-gradient(90deg, rgba(23,20,31,0.08) 1px, transparent 1px); }
 .stack > * + * { margin-top: var(--stack, 1rem); }
 .cluster { display: flex; flex-wrap: wrap; gap: var(--gap, 12px); align-items: center; }
 main { display: block; min-height: 60vh; }
 .site-main { outline: none; }
 
 /* ── Type ──────────────────────────────────────────────────────────────── */
-h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 650; line-height: 1.08; letter-spacing: -0.02em; text-wrap: balance; font-variation-settings: 'opsz' 48; }
-h1 { font-size: var(--step-5); letter-spacing: -0.035em; font-weight: 700; }
-h2 { font-size: var(--step-4); letter-spacing: -0.03em; }
+h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 700; line-height: 1.08; letter-spacing: -0.015em; text-wrap: balance; }
+h1 { font-size: var(--step-5); letter-spacing: -0.025em; font-weight: 800; }
+h2 { font-size: var(--step-4); letter-spacing: -0.02em; }
 h3 { font-size: var(--step-2); }
 h4 { font-size: var(--step-1); letter-spacing: -0.01em; }
 p { text-wrap: pretty; }
 .lead { font-size: var(--step-1); color: var(--ink-2); line-height: 1.55; max-width: 62ch; }
 .muted { color: var(--ink-3); }
-.mono { font-family: var(--font-mono); font-feature-settings: 'zero', 'calt' 0; }
+/* Historical name: dates and counts. Plain text with even-width figures; the
+   monospace face is kept for code only. */
+.mono { font-variant-numeric: tabular-nums; }
 .accent { color: var(--violet); }
-/* Marker-pen highlight behind a word. */
-.mark { position: relative; z-index: 0; white-space: nowrap; }
-.mark::before { content: ''; position: absolute; z-index: -1; left: -0.08em; right: -0.08em; bottom: 0.06em; height: 0.42em; background: var(--lime); transform: skew(-8deg) rotate(-1deg); transform-origin: left; animation: mark-in 700ms var(--ease-out) 300ms both; }
-.mark--orange::before { background: var(--orange); }
-:root[data-theme='dark'] .mark::before { opacity: 0.85; }
-@keyframes mark-in { from { transform: skew(-8deg) rotate(-1deg) scaleX(0); } }
 .nowrap { white-space: nowrap; }
 .tabular { font-variant-numeric: tabular-nums; }
 

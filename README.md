@@ -61,7 +61,7 @@ supabase/           database migrations and edge functions
 
 ## Design notes
 
-- The default theme is light, with grid paper, AWS-inspired violet and an orange accent. A dark theme is available from the toggle in the nav; it follows the visitor's choice and is remembered.
+- The default theme is light, with grid paper, AWS-inspired violet and an orange accent. Type is set in Schibsted Grotesk; a monospace face appears only for code. A dark theme is available from the toggle in the nav; it follows the visitor's choice and is remembered.
 - AWS names are used only to describe the programme. The footer carries a trademark notice, and no AWS logos are used as the club's own mark.
 - Accessibility features: a skip link, visible focus rings, keyboard-operable menus, a lightbox and command palette (<kbd>Ctrl</kbd>/<kbd>⌘</kbd>+<kbd>K</kbd> or <kbd>/</kbd>), alt text from gallery captions, and `prefers-reduced-motion` support throughout.
 

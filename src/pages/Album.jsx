@@ -1,5 +1,4 @@
 import { Link, useParams } from 'react-router-dom';
-import { FiArrowRight } from 'react-icons/fi';
 import { getAlbum, getEvent, albums, site } from '../lib/content';
 import { formatDate, plural } from '../lib/format';
 import { metaFor } from '../lib/meta-runtime';
@@ -30,14 +29,14 @@ export default function Album() {
           {album.date && ` · ${formatDate(album.date, { month: 'long', year: 'numeric' })}`}
           {album.photographer && ` · 📷 ${album.photographer}`}
         </p>
-        {ev && <Link to={`/events/${ev.slug}`} className="btn btn--ghost btn--sm album-event">About the event <FiArrowRight aria-hidden="true" /></Link>}
+        {ev && <Link to={`/events/${ev.slug}`} className="btn btn--ghost btn--sm album-event">About the event</Link>}
       </PageHeader>
       <section className="section section--tight">
         <div className="container">
           <PhotoGrid photos={album.photos} title={album.title} />
           {others.length > 0 && (
             <div className="album-more">
-              <p className="path-label"><span className="path-label__prefix">/</span>more albums</p>
+              <p className="path-label"><span>More albums</span></p>
               <div className="cluster">{others.map((a) => <Link key={a.slug} className="chip" to={`/gallery/${a.slug}`}>{a.title}</Link>)}</div>
             </div>
           )}

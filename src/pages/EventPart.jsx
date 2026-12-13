@@ -1,5 +1,5 @@
 import { Link, Navigate, useParams } from 'react-router-dom';
-import { FiArrowLeft, FiArrowRight, FiCalendar, FiMapPin, FiUsers, FiFileText, FiCreditCard } from 'react-icons/fi';
+import { FiArrowLeft, FiCalendar, FiMapPin, FiUsers, FiFileText, FiCreditCard } from 'react-icons/fi';
 import { getEvent, site } from '../lib/content';
 import { metaFor } from '../lib/meta-runtime';
 import { useSeo } from '../lib/seo';
@@ -48,7 +48,7 @@ export default function EventPart() {
 
       <div className="container container--mid part-body">
         <p className="part-note mono">
-          <span className="accent">note:</span> {event.title} has ended. Below are the event briefs as they were published before each event.
+          {event.title} has ended. Below are the event briefs as they were published before each event.
         </p>
         {part.items.map((item) => (
           <ScrollReveal as="section" key={item.id} id={item.id} className="part-item" aria-labelledby={`${item.id}-h`}>
@@ -88,7 +88,7 @@ export default function EventPart() {
         ) : <span />}
         {next ? (
           <Link to={`/events/${event.slug}/${next.slug}`} className="pager pager--next" style={{ '--part': next.color }}>
-            <span className="mono muted">{next.label} <FiArrowRight aria-hidden="true" /></span>
+            <span className="mono muted">{next.label}</span>
             <span className="pager__title">{next.title}</span>
           </Link>
         ) : <span />}

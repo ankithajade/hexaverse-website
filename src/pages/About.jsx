@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { FiArrowRight, FiArrowUpRight, FiTool, FiZap, FiCompass, FiAward, FiUsers, FiFlag } from 'react-icons/fi';
+import { FiArrowUpRight, FiTool, FiZap, FiCompass, FiAward, FiUsers, FiFlag } from 'react-icons/fi';
 import { about, site, team } from '../lib/content';
 import { formatDate } from '../lib/format';
 import { metaFor } from '../lib/meta-runtime';
@@ -25,7 +25,7 @@ export default function About() {
       <section className="section">
         <div className="container about-mission">
           <ScrollReveal className="about-mission__text">
-            <p className="path-label"><span className="path-label__prefix">/</span>mission</p>
+            <p className="path-label"><span>Mission</span></p>
             <p className="about-mission__statement">{about.mission}</p>
           </ScrollReveal>
           <ScrollReveal className="about-mission__pillars">
@@ -33,7 +33,6 @@ export default function About() {
               <div key={p.id} className="mini-pillar">
                 <span className="mono muted">0{i + 1}</span>
                 <span className="mini-pillar__title">{p.title}</span>
-                <span className="mini-pillar__cmd mono"><span className="accent">$</span> {p.command}</span>
               </div>
             ))}
           </ScrollReveal>
@@ -67,7 +66,7 @@ export default function About() {
             <p className="mono programme__tag">part of a global network</p>
           </ScrollReveal>
           <ScrollReveal className="programme__text">
-            <p className="path-label"><span className="path-label__prefix">/</span>programme</p>
+            <p className="path-label"><span>Programme</span></p>
             <h2 id="programme-title">Part of {site.programme.name}</h2>
             <p className="lead">{site.programme.blurb}</p>
             <p className="muted" style={{ marginTop: 12 }}>
@@ -87,7 +86,7 @@ export default function About() {
               <Avatar person={lead} size="xl" />
             </ScrollReveal>
             <ScrollReveal className="faculty-lead__text">
-              <p className="path-label"><span className="path-label__prefix">/</span>faculty lead</p>
+              <p className="path-label"><span>Faculty lead</span></p>
               <h2 id="faculty-title">{lead.name}</h2>
               <p className="faculty-lead__role">{lead.role}{lead.department ? ` · ${lead.department}` : ''}</p>
               {quote ? (
@@ -99,7 +98,7 @@ export default function About() {
                   {lead.name} is the club's Faculty Lead and mentors the student crew that runs every event.
                 </p>
               )}
-              <Link to="/team" className="btn btn--text" style={{ paddingLeft: 0, marginTop: 16 }}>Meet the team <FiArrowRight aria-hidden="true" /></Link>
+              <Link to="/team" className="btn btn--text" style={{ paddingLeft: 0, marginTop: 16 }}>Meet the team</Link>
             </ScrollReveal>
           </div>
         </section>
@@ -128,12 +127,12 @@ export default function About() {
       <section className="section section--ruled" aria-labelledby="college-title">
         <div className="container college">
           <ScrollReveal>
-            <p className="path-label"><span className="path-label__prefix">/</span>home base</p>
+            <p className="path-label"><span>Home base</span></p>
             <h2 id="college-title">{site.college.name}</h2>
             <p className="lead">We&apos;re based at DBIT in Kumbalagodu, on Mysore Road, Bengaluru. Most of our events run here, and we&apos;ve started taking workshops beyond it.</p>
             <div className="cluster" style={{ marginTop: 24 }}>
               <a href={site.college.website} target="_blank" rel="noopener noreferrer" className="btn btn--ghost">DBIT website <FiArrowUpRight aria-hidden="true" /></a>
-              <Link to="/contact" className="btn btn--text">How to find us <FiArrowRight aria-hidden="true" /></Link>
+              <Link to="/contact" className="btn btn--text">How to find us</Link>
             </div>
           </ScrollReveal>
           <ScrollReveal className="college__logo">

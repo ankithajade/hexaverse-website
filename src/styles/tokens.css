@@ -36,8 +36,7 @@
   --orange: #ff9900;        /* decoration, or with --ink text (8.5:1) */
   --orange-ink: #9a3412;    /* orange text on light */
   --orange-soft: #fff1dc;
-  --lime: #c6f135;          /* decoration, always with --ink text (13:1) */
-  --lime-soft: #f1fccd;
+  --sun: #ffc65c;           /* accent text on violet and ink bands only */
   --violet-deep: #2a1570;   /* colour bands with white text */
   --green: #1f7a4d;
   --green-soft: #e3f4ea;
@@ -52,8 +51,9 @@
   --c-outreach: #1f7a4d;
 
   /* Type */
-  --font-display: 'Bricolage Grotesque Variable', 'Bricolage Grotesque', ui-sans-serif, system-ui, sans-serif;
-  --font-body: 'Inter Variable', 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  /* One family, Schibsted Grotesk, for headings and text; mono only for code. */
+  --font-display: 'Schibsted Grotesk Variable', 'Schibsted Grotesk', ui-sans-serif, system-ui, sans-serif;
+  --font-body: 'Schibsted Grotesk Variable', 'Schibsted Grotesk', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-mono: 'JetBrains Mono Variable', 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
 
   --step--1: clamp(0.8rem, 0.78rem + 0.1vw, 0.86rem);
@@ -106,7 +106,6 @@
 
   --violet: #a58bff;
   --violet-deep: #1e1150;
-  --lime-soft: #232b0c;
   --pop: #000;
   --violet-hover: #b9a3ff;
   --violet-bright: #8f72ff;

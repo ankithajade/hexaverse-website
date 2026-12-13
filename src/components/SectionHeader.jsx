@@ -1,11 +1,11 @@
-import PathLabel from './PathLabel';
 import ScrollReveal from './ScrollReveal';
 
-export default function SectionHeader({ label, prefix, title, children, action, align = 'left', id }) {
+/** Section heading with an optional lead paragraph and an action on the right.
+ *  `label` is accepted for older callers but not shown: the heading says it. */
+export default function SectionHeader({ title, children, action, align = 'left', id }) {
   return (
     <ScrollReveal className={`section-header section-header--${align}`}>
       <div className="section-header__text">
-        {label && <PathLabel prefix={prefix}>{label}</PathLabel>}
         <h2 id={id}>{title}</h2>
         {children && <p className="lead">{children}</p>}
       </div>

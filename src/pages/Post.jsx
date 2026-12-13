@@ -1,5 +1,5 @@
 import { Link, useParams } from 'react-router-dom';
-import { FiArrowLeft, FiArrowRight } from 'react-icons/fi';
+import { FiArrowLeft } from 'react-icons/fi';
 import { getPost, posts, getEvent, site } from '../lib/content';
 import { formatDate } from '../lib/format';
 import { metaFor } from '../lib/meta-runtime';
@@ -50,8 +50,8 @@ export default function Post() {
         <Markdown>{post.body}</Markdown>
         {ev && (
           <aside className="post__event">
-            <p className="path-label"><span className="path-label__prefix">/</span>related event</p>
-            <Link to={`/events/${ev.slug}`} className="post__event-link">{ev.title} <FiArrowRight aria-hidden="true" /></Link>
+            <p className="path-label"><span>Related event</span></p>
+            <Link to={`/events/${ev.slug}`} className="post__event-link">{ev.title}</Link>
           </aside>
         )}
         <div className="post__foot">
@@ -62,7 +62,7 @@ export default function Post() {
             <Link to={`/blog/${older.slug}`} className="pager"><span className="mono muted"><FiArrowLeft aria-hidden="true" /> older</span><span className="pager__title">{older.title}</span></Link>
           ) : <span />}
           {newer ? (
-            <Link to={`/blog/${newer.slug}`} className="pager pager--next"><span className="mono muted">newer <FiArrowRight aria-hidden="true" /></span><span className="pager__title">{newer.title}</span></Link>
+            <Link to={`/blog/${newer.slug}`} className="pager pager--next"><span className="mono muted">newer</span><span className="pager__title">{newer.title}</span></Link>
           ) : <span />}
         </nav>
       </div>

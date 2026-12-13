@@ -2,9 +2,9 @@
   "intro": "We're the AWS Student Builder Group at Don Bosco Institute of Technology, Bengaluru: a student-run community that learns cloud by building with it. Hands-on workshops, hackathons, campus-wide fests and a crew that helps each other ship.",
   "mission": "Make building in the cloud feel normal for every student at DBIT, whatever their branch or year. We teach by doing, put real AWS tools in students' hands early, and open doors to the wider builder community beyond campus.",
   "pillars": [
-    { "id": "learn", "title": "Learn", "command": "learn --path cloud-practitioner", "text": "Beginner-friendly workshops, guided AWS learning paths and certification guidance, from your first Builder ID to your first certification." },
-    { "id": "build", "title": "Build", "command": "build --team --ship", "text": "Hackathons, labs and challenges where you ship real things on AWS: ML models, AI apps, serverless backends, edge-to-cloud systems." },
-    { "id": "connect", "title": "Connect", "command": "connect --campus --community", "text": "Meet builders across every department and other colleges, learn from industry speakers, and plug into the global AWS community." }
+    { "id": "learn", "title": "Learn", "text": "Beginner-friendly workshops, guided AWS learning paths and certification guidance, from your first Builder ID to your first certification." },
+    { "id": "build", "title": "Build", "text": "Hackathons, labs and challenges where you ship real things on AWS: ML models, AI apps, serverless backends, edge-to-cloud systems." },
+    { "id": "connect", "title": "Connect", "text": "Meet builders across every department and other colleges, learn from industry speakers, and plug into the global AWS community." }
   ],
   "benefits": [
     { "title": "Hands-on workshops", "text": "Two-day, lab-first sessions on real AWS services: IAM, EC2, S3, SageMaker, Bedrock, Amazon Q and more." },

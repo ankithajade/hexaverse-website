@@ -1,5 +1,5 @@
 import { Link, Navigate, useParams } from 'react-router-dom';
-import { FiMapPin, FiCalendar, FiUsers, FiArrowUpRight, FiArrowRight, FiArrowLeft, FiFileText, FiStar, FiLayers, FiTag, FiAward } from 'react-icons/fi';
+import { FiMapPin, FiCalendar, FiUsers, FiArrowUpRight, FiArrowLeft, FiFileText, FiStar, FiLayers, FiTag, FiAward } from 'react-icons/fi';
 import { getEvent, events, eventStatus, parseDate, legacyEventRedirect, albums, posts, site, EVENT_TYPES } from '../lib/content';
 import { formatDateRange, formatTimeRange, formatDate, dateBlock, relativeDays } from '../lib/format';
 import { metaFor } from '../lib/meta-runtime';
@@ -20,10 +20,9 @@ import Img from '../components/Img';
 import AnimatedNumber from '../components/AnimatedNumber';
 import NotFound from './NotFound';
 
-function Section({ id, label, title, children }) {
+function Section({ id, title, children }) {
   return (
     <ScrollReveal as="section" className="ev-section" aria-labelledby={`${id}-h`} id={id}>
-      <p className="path-label"><span className="path-label__prefix">#</span>{label}</p>
       <h2 id={`${id}-h`} className="ev-section__title">{title}</h2>
       {children}
     </ScrollReveal>
@@ -260,7 +259,7 @@ export default function EventDetail() {
               <div className="cluster" style={{ marginTop: 16 }}>
                 {eventAlbums.map((a) => (
                   <Link key={a.slug} to={`/gallery/${a.slug}`} className="btn btn--ghost">
-                    View all {a.photos.length} photos <FiArrowRight aria-hidden="true" />
+                    View all {a.photos.length} photos
                   </Link>
                 ))}
               </div>
@@ -292,7 +291,7 @@ export default function EventDetail() {
                     <span className="mono muted">{formatDate(p.date)} · {p.minutes} min read</span>
                     <span className="related-post__title">{p.title}</span>
                   </span>
-                  <FiArrowRight aria-hidden="true" />
+                 
                 </Link>
               ))}
             </Section>
@@ -301,7 +300,7 @@ export default function EventDetail() {
 
         <aside className="ev-aside" aria-label="Event at a glance">
           <div className="glance">
-            <p className="path-label"><span className="path-label__prefix">&gt;_</span>at a glance</p>
+            <p className="path-label"><span>At a glance</span></p>
             <dl className="glance__list">
               {glance.map((g) => (
                 <div key={g.label} className="glance__row">
@@ -342,7 +341,7 @@ export default function EventDetail() {
         ) : <span />}
         {newer ? (
           <Link to={`/events/${newer.slug}`} className="pager pager--next">
-            <span className="mono muted">later <FiArrowRight aria-hidden="true" /></span>
+            <span className="mono muted">later</span>
             <span className="pager__title">{newer.title}</span>
           </Link>
         ) : <span />}

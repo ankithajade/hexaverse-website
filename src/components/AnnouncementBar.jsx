@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { FiX, FiArrowRight } from 'react-icons/fi';
+import { FiX } from 'react-icons/fi';
 import { site } from '../lib/content';
 
 const KEY = 'sbg:announce-dismissed';
@@ -22,8 +22,8 @@ export default function AnnouncementBar() {
         <span className="announce__dot" aria-hidden="true" />
         <p>{a.text}</p>
         {a.link && (external
-          ? <a href={a.link} className="announce__link" target="_blank" rel="noopener noreferrer">{a.linkLabel || 'Learn more'} <FiArrowRight aria-hidden="true" /></a>
-          : <Link to={a.link} className="announce__link">{a.linkLabel || 'Learn more'} <FiArrowRight aria-hidden="true" /></Link>)}
+          ? <a href={a.link} className="announce__link" target="_blank" rel="noopener noreferrer">{a.linkLabel || 'Learn more'}</a>
+          : <Link to={a.link} className="announce__link">{a.linkLabel || 'Learn more'}</Link>)}
         <button type="button" className="announce__close" onClick={dismiss} aria-label="Dismiss announcement"><FiX aria-hidden="true" /></button>
       </div>
     </div>

@@ -20,7 +20,7 @@ export default class ErrorBoundary extends Component {
     const isChunkError = /Loading chunk|dynamically imported module|Failed to fetch/i.test(String(this.state.error?.message));
     return (
       <div className="crash container container--narrow" role="alert">
-        <p className="path-label"><span className="path-label__prefix">&gt;_</span>process exited with code 1</p>
+        <p className="path-label"><span>Something went wrong</span></p>
         <h1>{isChunkError ? 'The site was just updated.' : 'Something broke on this page.'}</h1>
         <p className="lead">
           {isChunkError

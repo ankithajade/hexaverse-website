@@ -127,7 +127,7 @@ export default function Events() {
             ) : (
               groups.map(([year, items]) => (
                 <div key={year || 'all'} className="events-group">
-                  {year && <h2 className="events-group__year mono"><span className="accent">/</span>{year}<span className="muted"> · {items.length} {items.length === 1 ? 'event' : 'events'}</span></h2>}
+                  {year && <h2 className="events-group__year">{year}<span className="muted">, {items.length} {items.length === 1 ? 'event' : 'events'}</span></h2>}
                   <motion.ul className="events-grid" role="list" layout={!reduced}>
                     <AnimatePresence initial={false} mode="popLayout">
                       {items.map((e) => (
